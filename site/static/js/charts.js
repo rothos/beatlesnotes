@@ -882,9 +882,9 @@
     const oscs = [], timers = [];
     // tempo can change at any moment: keep an anchor (beat, time) and the current seconds-per-beat
     let spb = 60 / +slider.value;
-    // starting from a clicked bar: begin at the last time it comes round, so a repeat it sits in is played only once
+    // starting from a clicked bar: begin the first time it comes round, so the repeats it sits in are all played
     // (from a dot on a loop's badge: at the start of that time round)
-    let next = from === undefined ? 0 : Math.max(0, from.loop ? events.findIndex((e) => e.passes && e.passes[from.loop] === from.pass) : events.map((e) => e.slot).lastIndexOf(from));
+    let next = from === undefined ? 0 : Math.max(0, from.loop ? events.findIndex((e) => e.passes && e.passes[from.loop] === from.pass) : events.map((e) => e.slot).indexOf(from));
     let anchorBeat = next ? events[next].beat : 0, anchorTime = ctx.currentTime + 0.08;
     const timeOf = (b) => anchorTime + (b - anchorBeat) * spb;
     let finished = false;
