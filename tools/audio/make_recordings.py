@@ -44,6 +44,7 @@ FREE = {
 # Charts that count their beats differently from the rest of their song: (tempo, chart beats to each of its beats)
 COUNTED = {
     "127.4": (95, 1),             # Lady Madonna: the last lick, slowing (by ear)
+    "74.1": (None, 1), "74.2": (None, 1), "74.3": (None, 1),   # I've Just Seen A Face: these charts are in 2/2
     "178.4": (None, 1),           # Something: timed against the record at 1:14
 }
 FRAC = {"0.333": 1 / 3, "0.5": 0.5, "1": 1, "2": 2, "3": 3}

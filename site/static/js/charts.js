@@ -596,6 +596,7 @@
       if ((m = /^skip\b\s*(.*)$/.exec(line))) { model.skip = m[1] || true; return; }
       if ((m = /^meter\s+(\d+\/\d+)/.exec(line))) { model.meter = m[1]; bpb = meterBeats(m[1]); return; }
       if ((m = /^differs\s+(.*)$/.exec(line))) { model.differs = m[1]; return; }  // where the chart departs from Pollack's
+      if ((m = /^note\s+(.*)$/.exec(line))) { model.remark = m[1]; return; }  // something of ours to say about the chart as he typed it
       if ((m = /^key\s+(\S+)/.exec(line))) { model.key = m[1]; return; }
       if ((m = /^system\b\s*(.*)$/.exec(line))) { sys = { label: m[1] || null, rows: [], note: null }; model.systems.push(sys); return; }
       if ((m = /^caption\s+(.*)$/.exec(line))) { if (sys) { sys.note = m[1]; sys.times = timesIn(m[1]); } return; }  // a "2X" here repeats the whole system
@@ -716,6 +717,7 @@
     current.cleanup();
     current.timers.forEach(clearTimeout);
     current.fig.querySelectorAll(".bar.playing").forEach((b) => b.classList.remove("playing"));
+    showPasses(current.fig, {});
     current.btn.setAttribute("aria-pressed", "false");
     current.btn.setAttribute("aria-label", "Play this progression");
     current.btn.innerHTML = PLAY_ICON;
@@ -732,6 +734,22 @@
 
   // Turn the parsed chart into a timeline measured in beats. Each playable row of a system is a track;
   // the system's driving row (chords, else bass, else the first voice) sets how many bars it lasts.
+  // the passages of a system that are played more than once, as [{ from, to, times }] in bars: a bar marked "[3X]"
+  // ("2x", "m.1/3, 2x" …) starts one, running to a bar closed with ":" or to the end of the system
+  function loopsIn(sys) {
+    const loops = [];
+    const at = (k) => sys.rows.map((r) => r.bars[k]).filter(Boolean);
+    for (let i = 0; i < sys.length; i++) {
+      const times = at(i).map((b) => timesIn(b.mark)).find(Boolean) || 0;
+      if (!times) continue;
+      let to = i;
+      while (to < sys.length - 1 && !at(to).some((b) => b.close)) to++;
+      loops.push({ from: i, to, times });
+      i = to;
+    }
+    return loops;
+  }
+
   function timeline(model, beatsPerBar) {
     const events = [];   // { beat, slot } to light a bar, or { beat, track, kind, chord|pitch }
     let beat = 0, slot = 0;
@@ -749,7 +767,7 @@
       if (row.role !== "chords" && !(evs.length && evs[0].at === 0)) evs.unshift({ b: { rest: true }, at: 0 });
       evs.forEach((e) => {
         const b = e.b;
-        const ev = { beat: start + e.at, track: b.riff ? "r" : trackOf(sys, row), role: b.riff ? "voice" : row.role, register: b.riff ? 64 : row.register };
+        const ev = { beat: start + e.at, track: b.riff ? "r" : trackOf(sys, row), role: b.riff ? "voice" : row.role, register: b.riff ? 64 : row.register, from: b };
         if (b.chord) Object.assign(ev, { kind: "chord", chord: b.chord, noBass: hasBass, soft: voices > 0 });
         else if (b.pitch !== undefined) Object.assign(ev, { kind: "note", pitch: b.pitch, midi: b.midi, midis: b.midis });
         else if (b.rest) ev.kind = "rest";
@@ -759,20 +777,22 @@
       });
     }
 
-    // the order a system's bars are played in: a bar marked "[3X]" ("2x", "m.1/3, 2x" …) starts a
-    // passage played that many times, running to a bar closed with ":" or to the end of the system;
-    // a caption "2X" repeats the whole system. So a chart can't say "2X" without playing it
-    function playOrder(sys) {
-      const order = [];
-      const at = (k) => sys.rows.map((r) => r.bars[k]).filter(Boolean);
+    // the order a system's bars are played in, as [{ bar, passes }]; a caption "2X" repeats the whole system. So a
+    // chart can't say "2X" without playing it. passes: { id of the loop's badge: which time round this is }
+    function playOrder(sys, first) {
+      const loops = loopsIn(sys), order = [];
       for (let i = 0; i < sys.length; ) {
-        const times = at(i).map((b) => timesIn(b.mark)).find(Boolean) || 0;
-        let end = i;
-        if (times) while (end < sys.length - 1 && !at(end).some((b) => b.close)) end++;
-        for (let n = 0; n < (times || 1); n++) for (let k = i; k <= end; k++) order.push(k);
-        i = end + 1;
+        const l = loops.find((x) => x.from === i) || { from: i, to: i, times: 1 };
+        for (let n = 1; n <= l.times; n++) for (let k = l.from; k <= l.to; k++) order.push({ bar: k, passes: l.times > 1 ? { ["b" + (first + i)]: n } : {} });
+        i = l.to + 1;
       }
-      return sys.times ? Array(sys.times).fill(order).flat() : order;
+      if (!sys.times) return order;
+      return Array.from({ length: sys.times }, (_, n) => order.map((o) => ({ bar: o.bar, passes: Object.assign({ ["s" + first]: n + 1 }, o.passes) }))).flat();
+    }
+    // a bar lights up when it starts, then its beats are counted off
+    function barStart(slot, start, len, passes) {
+      events.push({ beat: start, slot, of: +len.toFixed(3), passes });
+      for (let n = 1; n < len - 0.01; n++) events.push({ beat: start + n, tick: n + 1, inSlot: slot });
     }
 
     const heard = new Set();   // tracks that have sounded so far
@@ -788,17 +808,17 @@
         // a pickup lasts as many beats as it has notes or chords (up to a bar less one)
         const n = Math.max(...sys.rows.map((r) => (r.pickup ? r.pickup.beats.filter((b) => b.chord || b.pitch !== undefined).length : 0)));
         const len = sys.pickupLen || Math.max(1, Math.min(beatsPerBar - 1, n));
-        events.push({ beat, slot: slot++ });
+        barStart(slot++, beat, len, {});
         sys.rows.forEach((row, ri) => { if (row.pickup && row.role !== "other") barEvents(sys, row, ri, row.pickup, beat, len, hasBass, voices); });
         beat += len;
       }
       // a repeated bar lights up again each time round, so slots follow the drawn bars
       const first = slot;
       slot += sys.length;
-      playOrder(sys).forEach((i) => {
+      playOrder(sys, first).forEach(({ bar: i, passes }) => {
         // a transcribed bar may have its own length ("<3>")
         const barLen = Math.max(0, ...sys.rows.map((r) => (r.bars[i] && r.bars[i].len) || 0)) || beatsPerBar;
-        events.push({ beat, slot: first + i });
+        barStart(first + i, beat, barLen, passes);
         sys.rows.forEach((row, ri) => {
           if (row.role === "other") return;
           const bar = row.bars[i];
@@ -812,7 +832,6 @@
     return { events, total: beat };
   }
 
-  // count: how many of Pollack's beats go by in one beat of the record (2 where he writes a song in double time)
   // free: [[beat, seconds], …] for a passage the record plays out of tempo. Its beats are moved so that at the
   // starting tempo each chord falls where it does on the record; the slider then speeds the whole thing up or down.
   function followRecord(tl, free, beatsPerSecond) {
@@ -825,32 +844,62 @@
     return { events: tl.events.map((e) => Object.assign({}, e, { beat: warp(e.beat) })), total: warp(tl.total) };
   }
 
+  // light the bar being played, with its first beat, and fill in the dots of the loop it is in
+  function showBar(fig, ev) {
+    fig.querySelectorAll(".bar.playing").forEach((x) => x.classList.remove("playing"));
+    fig.querySelectorAll(`.bar[data-slot="${ev.slot}"]`).forEach((x) => {
+      x.style.setProperty("--of", ev.of);
+      x.style.setProperty("--now", 1);
+      x.classList.add("playing");
+    });
+    showPasses(fig, ev.passes);
+  }
+  function showBeat(fig, ev) {
+    fig.querySelectorAll(`.bar.playing[data-slot="${ev.inSlot}"]`).forEach((x) => x.style.setProperty("--now", ev.tick));
+  }
+  function showPasses(fig, passes) {
+    fig.querySelectorAll(".loop").forEach((x) => {
+      const pass = passes[x.dataset.loop] || 0;
+      x.classList.toggle("on", pass > 0);
+      x.querySelectorAll("i").forEach((dot, n) => dot.classList.toggle("done", n < pass));
+    });
+  }
+  // the badge at the start of a loop: "2X" and a dot for each time round, which plays from there
+  const loopBadge = (id, times) => `<span class="loop" data-loop="${id}" title="Played ${times} times">${times}X<span class="passes">` +
+    Array.from({ length: times }, (_, n) => `<button type="button" data-pass="${n + 1}" title="Play from time ${n + 1} of ${times}" aria-label="Play from time ${n + 1} of ${times}"><i></i></button>`).join("") + `</span></span>`;
+  // what is left of a mark or caption once its "2X" is on a badge
+  const withoutTimes = (t) => t.replace(/(^|[\s,]+)\d+\s*x\b!*\s*([.,;]\s*|$|(?=\S)|(?=\s))/i, (m, a, b) => (a.trim() && b.trim() ? ", " : "")).trim().replace(/^\.+$/, "");
+
   function play(fig, model, btn, slider, beatsPerBar, opts, from) {
     if (current && current.fig === fig && from === undefined) { stop(); return; }
     stop();
     audio();
-    const count = opts.count || 1;
     let tl = timeline(model, beatsPerBar);
-    if (opts.free) tl = followRecord(tl, opts.free, (opts.bpm * count) / 60);
+    if (opts.free) tl = followRecord(tl, opts.free, opts.bpm / 60);
     const { events, total } = tl;
     const bus = ctx.createGain();
     bus.connect(master);
     const oscs = [], timers = [];
     // tempo can change at any moment: keep an anchor (beat, time) and the current seconds-per-beat
-    let spb = 60 / (+slider.value * count);
+    let spb = 60 / +slider.value;
     // starting from a clicked bar: begin at the last time it comes round, so a repeat it sits in is played only once
-    let next = from === undefined ? 0 : Math.max(0, events.map((e) => e.slot).lastIndexOf(from));
+    // (from a dot on a loop's badge: at the start of that time round)
+    let next = from === undefined ? 0 : Math.max(0, from.loop ? events.findIndex((e) => e.passes && e.passes[from.loop] === from.pass) : events.map((e) => e.slot).lastIndexOf(from));
     let anchorBeat = next ? events[next].beat : 0, anchorTime = ctx.currentTime + 0.08;
     const timeOf = (b) => anchorTime + (b - anchorBeat) * spb;
     let finished = false;
     const tracks = {};   // track -> { sounding, last chord, voicing, midi }
+    const placed = new Map();   // what's written on the chart -> how it was voiced: a repeat sounds the same each time round
 
     // what one event sounds, as [[midi, gain], …] and a velocity; keeps each track's chord, voicing and last note
     const sound = (ev, tr) => {
       if (ev.kind === "chord" || ev.kind === "hold") {
         const chord = ev.chord || tr.last;
         if (!chord) return null;
-        if (ev.chord) tr.voicing = voice(chord, tr.voicing && tr.voicing.notes);
+        if (ev.chord) {
+          tr.voicing = placed.get(ev.from) || voice(chord, tr.voicing && tr.voicing.notes);
+          placed.set(ev.from, tr.voicing);
+        }
         else tr.voicing = tr.voicing || voice(chord, null);
         const notes = tr.voicing.notes.map((m) => [m, 0.16]);
         if (!ev.noBass) notes.push([tr.voicing.bass, 0.26]);
@@ -861,7 +910,7 @@
       // a run of fourths doesn't carry it off the keyboard
       const ref = tr.midi || ev.register;
       const pc = ((ev.pitch % 12) + 12) % 12;
-      let m = ev.midi;   // set when the chart shows the octave
+      let m = ev.midi !== undefined ? ev.midi : placed.get(ev.from);   // set when the chart shows the octave, or on a repeat
       if (m === undefined) {
         let best = Infinity;
         for (let c = pc + 24; c <= 96; c += 12) {
@@ -870,6 +919,7 @@
         }
       }
       tr.midi = m;
+      placed.set(ev.from, m);
       const amp = ev.role === "bass" ? 0.28 : ev.register >= 66 ? 0.24 : 0.17;
       return { notes: (ev.midis || [m]).map((x) => [x, ev.midis ? amp * 0.8 : amp]), vel: 1 };
     };
@@ -877,7 +927,7 @@
     const held = {};
     for (let k = 0; k < next; k++) {
       const ev = events[k];
-      if (ev.slot !== undefined) continue;
+      if (ev.slot !== undefined || ev.tick) continue;
       const tr = tracks[ev.track] || (tracks[ev.track] = {});
       held[ev.track] = ev.kind === "rest" ? null : sound(ev, tr) || held[ev.track];
     }
@@ -890,12 +940,8 @@
       while (next < events.length && timeOf(events[next].beat) < horizon) {
         const ev = events[next++];
         const t = Math.max(timeOf(ev.beat), ctx.currentTime);
-        if (ev.slot !== undefined) {
-          const sl = ev.slot;
-          timers.push(setTimeout(() => {
-            fig.querySelectorAll(".bar.playing").forEach((x) => x.classList.remove("playing"));
-            fig.querySelectorAll(`.bar[data-slot="${sl}"]`).forEach((x) => x.classList.add("playing"));
-          }, Math.max(0, (t - ctx.currentTime) * 1000)));
+        if (ev.slot !== undefined || ev.tick) {
+          timers.push(setTimeout(() => (ev.tick ? showBeat(fig, ev) : showBar(fig, ev)), Math.max(0, (t - ctx.currentTime) * 1000)));
           continue;
         }
         const tr = tracks[ev.track] || (tracks[ev.track] = {});
@@ -916,7 +962,7 @@
       if (!current || current.fig !== fig) return;
       const now = ctx.currentTime;
       if (now > anchorTime) { anchorBeat += (now - anchorTime) / spb; anchorTime = now; }
-      spb = 60 / (+slider.value * count);
+      spb = 60 / +slider.value;
     };
     slider.addEventListener("input", onTempo);
     btn.setAttribute("aria-pressed", "true");
@@ -1088,18 +1134,29 @@
     const key = model.key ? prettyKey(model.key) : null;
     const tempoId = "tempo-" + Math.random().toString(36).slice(2, 8);
     // a passage out of tempo has no beats per minute to show, so its slider gives the speed against the record's
+    const start = opts.startAt || opts.bpm || 120;
+    // the tempo shown is that of the beats in the chart. Where Pollack counts the song at another rate than the record is
+    // felt (count: his beats to one of the record's, 2 in double time) the note beside it says so
+    const n = opts.count || 1, words = { 2: "two", 3: "three" };
+    const counted = opts.free ? "follows the record’s timing" : n === 1 ? "the record’s tempo"
+      : `the record’s ${opts.felt} bpm, ` + (n === 2 ? "written in double time" : n > 1 ? `with ${words[n] || n} beats here to each of its beats` : `with one beat here to ${words[Math.round(1 / n)] || Math.round(1 / n)} of its beats`) + " to match Pollack’s text";
     const speed = (v) => (opts.free ? Math.round((100 * v) / opts.bpm) + "%" : v + " bpm");
     wrap.innerHTML =
       `<div class="bars-head"><button type="button" class="playbtn" aria-pressed="false" aria-label="Play this progression">${PLAY_ICON}</button>` +
       (key ? `<span class="bars-key">in ${escapeHtml(key)}</span>` : "") +
-      `<label class="tempo" for="${tempoId}">${opts.free ? "Speed" : "Tempo"} <input id="${tempoId}" type="range" min="40" max="220" step="1" value="${opts.startAt || opts.bpm || 120}"><output>${speed(opts.startAt || opts.bpm || 120)}</output></label>` +
-      (opts.recorded ? `<span class="tempo-note" title="Measured from the record">${opts.free ? "follows the record’s timing" : "the record’s tempo"}</span>` : "") + `</div>`;
+      `<label class="tempo" for="${tempoId}">${opts.free ? "Speed" : "Tempo"} <input id="${tempoId}" type="range" min="40" max="${Math.max(220, Math.ceil(start * 1.25))}" step="1" value="${start}"><output>${speed(start)}</output></label>` +
+      (opts.recorded ? `<span class="tempo-note" title="Measured from the record">${counted}</span>` : "") + `</div>`;
     // slot numbers, so every row of a system lights up together as it plays
     let slot = 0;
     model.systems.forEach((sys) => {
       if (sys.label) { const p = document.createElement("p"); p.className = "bar-row-label"; p.textContent = sys.label; wrap.appendChild(p); }
       const nBars = Math.max(...sys.rows.map((r) => r.bars.length));
       const drvBars = sys.length;
+      const loops = sys.playable ? loopsIn(sys) : [], from = slot + (sys.pickup ? 1 : 0);
+      if (sys.playable && sys.times) {
+        wrap.insertAdjacentHTML("beforeend", `<div class="loop-row">${loopBadge("s" + from, sys.times)}</div>`);
+        if (!loops.length) loops.push({ from: 0, to: sys.length - 1, times: sys.times, whole: true });
+      }
       const showLabels = sys.rows.some((r) => r.label && !(sys.rows.length === 1 && r.role === "other"));
       const box = document.createElement("div");
       // every system is a grid of bars, so a wide one breaks into even pieces (fitSystems)
@@ -1129,9 +1186,10 @@
           const real = cells[i];
           const bar = real || { beats: [] };
           const b = document.createElement("div");
-          b.className = "bar" + (real ? "" : " pad") + (sys.pickup && i === 0 ? " pickup" : "") + (real && real.mark ? " marked" : "");
-          if (real && real.mark) b.dataset.mark = real.mark;
-          if (real && real.close) b.classList.add("repeat-end");
+          const n = i - (sys.pickup ? 1 : 0), starts = loops.find((l) => l.from === n), ends = loops.find((l) => l.to === n);
+          const badge = starts && !starts.whole && real && timesIn(real.mark) ? loopBadge("b" + (from + n), starts.times) : "";
+          const mark = real && real.mark ? (badge ? withoutTimes(real.mark) : real.mark) : "";
+          b.className = "bar" + (real ? "" : " pad") + (sys.pickup && i === 0 ? " pickup" : "") + (mark || badge ? " marked" : "") + (starts ? " repeat-start" : "") + (ends ? " repeat-end" : "");
           if (sys.playable && i < drvBars + (sys.pickup ? 1 : 0)) b.dataset.slot = slot + i;
           // an empty bar holds the chord in a chord row; in a line of notes it is silence
           b.innerHTML = (bar.beats.length ? bar.beats : [{ hold: row.role === "chords", empty: row.role !== "chords", text: "" }]).map((bt) => {
@@ -1144,6 +1202,7 @@
               (bt.rn2 ? `<span class="rn rn2">${prettyNumeral(bt.rn2)}</span>` : "") +
               (bt.note ? `<span class="bnote">${escapeHtml(bt.note)}</span>` : "") + `</span>`;
           }).join("");
+          if (mark || badge) b.insertAdjacentHTML("afterbegin", `<span class="mark">${badge}${escapeHtml(mark)}</span>`);
           // a short note or chord takes little room for its length: widen the bar until the letters don't run together
           if (model.explicit && real) {
             const all = bar.beats.reduce((t, x) => t + (x.dur || 0), 0);
@@ -1158,15 +1217,16 @@
       });
       wrap.appendChild(box);
       if (sys.playable) slot += drvBars + (sys.pickup ? 1 : 0);
-      if (sys.note) { const p = document.createElement("p"); p.className = "bar-row-label after"; p.textContent = sys.note; wrap.appendChild(p); }
+      const note = sys.note && sys.playable && sys.times ? withoutTimes(sys.note) : sys.note;
+      if (note) { const p = document.createElement("p"); p.className = "bar-row-label after"; p.textContent = note; wrap.appendChild(p); }
       if (sys.after) { const p = document.createElement("p"); p.className = "bar-row-label after"; p.textContent = sys.after; wrap.appendChild(p); }
     });
-    if (model.differs) {
+    [model.differs && "Differs from Pollack: " + model.differs, model.remark && "Note: " + model.remark].filter(Boolean).forEach((text) => {
       const p = document.createElement("p");
       p.className = "chart-differs";
-      p.textContent = "Differs from Pollack: " + model.differs;
+      p.textContent = text;
       wrap.appendChild(p);
-    }
+    });
     let tabs = fig.querySelector(".chart-versions");
     if (onRecord && !tabs) {
       tabs = document.createElement("div");
@@ -1216,6 +1276,8 @@
     btn.addEventListener("click", () => play(fig, model, btn, slider, beatsPerBar, opts));
     // click any bar to play from there (but not when selecting text)
     wrap.addEventListener("click", (e) => {
+      const dot = e.target.closest(".loop button");
+      if (dot) { play(fig, model, btn, slider, beatsPerBar, opts, { loop: dot.closest(".loop").dataset.loop, pass: +dot.dataset.pass }); return; }
       const bar = e.target.closest(".bar[data-slot]");
       if (!bar || (window.getSelection && String(window.getSelection()))) return;
       play(fig, model, btn, slider, beatsPerBar, opts, +bar.dataset.slot);
@@ -1237,8 +1299,10 @@
         if (beats < 2 || beats > 7) beats = 4;
         // a passage that goes at its own speed on the record has its own tempo
         const own = JSON.parse(host.dataset.tempos || "{}")[f.dataset.fig];
-        const bpm = Math.round(own || +host.dataset.bpm || 0);
-        render(f, { beatsPerBar: beats, bpm: bpm || 120, count: JSON.parse(host.dataset.counts || "{}")[f.dataset.fig] || +host.dataset.count || 1, free: JSON.parse(host.dataset.free || "{}")[f.dataset.fig], recorded: !!bpm });
+        const c = JSON.parse(host.dataset.counts || "{}")[f.dataset.fig] || +host.dataset.count || 1;
+        const count = c < 1 ? 1 / Math.round(1 / c) : c;   // (a third is stored as 0.333)
+        const felt = own || +host.dataset.bpm || 0, bpm = Math.round(felt * count);
+        render(f, { beatsPerBar: beats, bpm: bpm || 120, felt: Math.round(felt), count, free: JSON.parse(host.dataset.free || "{}")[f.dataset.fig], recorded: !!bpm });
       });
       document.addEventListener("keydown", (e) => { if (e.key === "Escape") stop(); });
     };

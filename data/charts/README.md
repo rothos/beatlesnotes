@@ -66,6 +66,9 @@ tune (use it where Pollack drew the tune as a graph, notes placed higher and low
 whenever the chart changes a note, chord or numeral he typed, or adds one. Octaves, rhythm, held blanks and
 respelled chord names don't need it (the About page covers those).
 
+**Notes.** `note <text>` puts a line under the chart, "Note: ...", for something of ours to say about a chart that is
+left as he typed it (Something's bridge, 178.4). His essays refer to his bars by number, so don't regroup them.
+
 **Timing.** By default the events in a bar share it equally. Two things override that, with `*n`
 (n beats): a rhythm that is actually marked (holds like `C - - -`, a beat-count or accent row, the
 essay text saying so), and typed columns that clearly line up with the beat. In "|B A G#  |", eight

@@ -1,0 +1,10 @@
+# You've Got To Hide Your Love Away, refrain (figure 18.2)
+# Pollack types two bars of D and counts the phrase as six bars. On the record all four phrases (two in each
+# refrain) are eight bars: G 2, C 2, D 4. His "4 -> 3 -> 2 -> 3" (G F# E F# over D) moves once a bar, so
+# it is spelled out here as Dsus4, D, Dsus2, D.
+key G
+
+system
+caption 2X
+chords   | G{I} | - | C{IV} | - | Dsus4{V 4} | D{3} | Dsus2{2} | D{3} |
+differs the D lasts four bars, not two, with the 4-3-2-3 moving once a bar, so each phrase is eight bars, not six.
