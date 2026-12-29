@@ -1,9 +1,10 @@
 # Thank You Girl, refrain ending in the later refrains: Paul's added upper part (figure 16.6)
 # In the first bar they sing in unison; in the second Paul splits off above John's tune, a fourth
-# then fourth then fifth above. The rhythm follows the typed columns.
+# then fourth then fifth above. The rhythm is timed from the isolated voices on the record, over all four refrains:
+# the third note of each bar comes early, on the "&" of 2.
 # Octaves checked against the record: an octave lower than first transcribed.
 key D
 
 system
-voice "Paul"   | E4*0.5 D4*1.5 D4*2 | F#4*0.5 E4*1.5 E4*2 |
-voice "John"   | E4*0.5 D4*1.5 D4*2 | C#4*0.5 B3*1.5 A3*2 |
+voice "Paul"   | E4*0.5 D4*1 D4*2.5 | F#4*0.5 E4*1 E4*2.5 |
+voice "John"   | E4*0.5 D4*1 D4*2.5 | C#4*0.5 B3*1 A3*2.5 |

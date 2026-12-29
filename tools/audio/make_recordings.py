@@ -14,7 +14,8 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 RULED = {
     "Tell Me Why": 1, "Thank You Girl": 1, "Getting Better": 1, "Yellow Submarine": 1, "Eleanor Rigby": 1, "Paperback Writer": 1,
     "Love Me Do": 1, "The End": 1, "Blue Jay Way": 1, "Dear Prudence": 1, "“Revolution” and “Revolution 1”": 1,
-    "Blackbird": 1, "It's All Too Much": 1,
+    "It's All Too Much": 1,
+    "Blackbird": 0.5,           # two chart beats to the foot tap (by ear)
     "What Goes On?": 0.5,       # refrain 0:06-0:30
     "One After 909": 0.5,       # verse 0:09-0:30
     "Mother Nature's Son": 0.5, # a 16-bar verse takes 22 seconds
@@ -39,6 +40,11 @@ FREE = {
     "32.1": [[0, 0], [4, 3.02], [6, 3.93], [8, 6.48], [12, 9.18], [14, 10.83], [16, 14.2]],     # Do You Want to Know a Secret
     "68.1": [[0, 0], [8, 3.97], [12, 5.36], [16, 6.99], [24, 9.22]],                            # You Like Me Too Much
     "182.1": [[0, 0], [8, 8.97], [10, 13.2]],                                                   # I Want You: steady 6/8, last chord held
+}
+# Charts that count their beats differently from the rest of their song: (tempo, chart beats to each of its beats)
+COUNTED = {
+    "127.4": (95, 1),             # Lady Madonna: the last lick, slowing (by ear)
+    "178.4": (None, 1),           # Something: timed against the record at 1:14
 }
 FRAC = {"0.333": 1 / 3, "0.5": 0.5, "1": 1, "2": 2, "3": 3}
 
@@ -88,6 +94,10 @@ def main(cache):
         own.update({k: round(60 * v[-1][0] / v[-1][1] / rec["count"], 1) for k, v in free.items()})   # the average speed
         if free:
             rec["free"] = free
+        counted = {k: v for k, v in COUNTED.items() if k in ids}
+        own.update({k: bpm for k, (bpm, _) in counted.items() if bpm})
+        if counted:
+            rec["counts"] = {k: c for k, (_, c) in counted.items()}
         if own:
             rec["charts"] = own
         out.append(rec)

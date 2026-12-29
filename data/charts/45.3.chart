@@ -1,15 +1,19 @@
 # Can't Buy Me Love, refrain, eight bars in four two-bar phrases (figure 45.3).
-# "CEG" before the first bar is a pickup (one beat each, rhythm not marked). Bar 4's "C  CGE" is
-# four equal events; "D F" in bar 7 two. The last bar is the next verse's downbeat C, no melody typed.
+# The rhythm is timed from the isolated voice, over both refrains: the band swings, and the long notes over the e minor
+# chords come in on the swung "and" of 4, just before the bar line. The others stay on the bar line as typed (settled by ear). The pickup and bar 4 have C on
+# beat 2 and the next notes on 3, the "and" of 3 and the "and" of 4. The last bar is the next verse's downbeat C,
+# no melody typed.
 # The bluesy E-flat D C of bar 3 sits under the chord C (I).
-#? Melody octaves are guesses (C4-G4 register); bar 4's C G E starts from middle C on the record, then returns to the
-#? G4 of bar 5, which differs from the rising C E G pickup of bar 1: check against the record.
+# Bar 4: Pollack types C G E; the record repeats the C E G of the pickup (measured, and by ear).
+#? Melody octaves are guesses (C4-G4 register).
 key C
 
 system
-voice "Melody"   C4 E4 G4 | G4 | E4 | Eb4 D4 | C4 C4 G4 E4 |
+voice "Melody"   C4*1 E4*2/3 G4*1 G4*1/3 | - | E4 | Eb4*1 D4*5/3 C4*4/3 | C4*1 C4*1 E4*2/3 G4*1 G4*1/3 |
 chords "Chords"  r*3 | e{iii} | a{vi} | C{I} | - |
 
 system
-voice "Melody"   | G4 | E4 | D4 F4 | G4 | r |
+voice "Melody"   | - | E4 | D4*5/3 F4*7/3 | G4 | r |
 chords "Chords"  | e{iii} | a{vi} | d{ii} | G{V} | [next verse] C{I} |
+
+differs in bar 4 the tune climbs C E G again, as in the pickup. He types C G E.

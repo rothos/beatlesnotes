@@ -1,9 +1,11 @@
 # Lady Madonna, outro: the chromatic lick of the last two bars, outer voices in parallel tenths
 # (figure 127.4). Pollack types the two lines with no bar lines or rhythm.
-#? The bar line (four notes, then the final C#/A in bar 2) and the equal note lengths are my placement; Pollack gives no rhythm.
+# The rhythm is timed from the piano on the record, at both places the lick is played (the end of the last verse and the
+# outro): C# for two beats as a pickup, D for two, Eb on 3, D on 4, and the last C# early, on the "&" of 4. Settled by ear,
+# with the tempo at about 95.
 #? Octaves (lower line A3, upper C#5, a tenth apart) are chosen for range; check against the record.
 key A
 
 system
-voice "Upper voice"   | C#5 D5 Eb5 D5 | C#5 |
-voice "Lower voice"   | A3 B3 Cn4 B3 | A3 |
+voice "Upper voice"   C#5*2 | D5*2 Eb5*1 D5*0.5 C#5*0.5 | - |
+voice "Lower voice"   A3*2 | B3*2 Cn4*1 B3*0.5 A3*0.5 | - |

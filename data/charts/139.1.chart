@@ -2,10 +2,11 @@
 # The guitar's two outer voices in parallel tenths, one system per phrase; the open G string that
 # drones between them on the record is not in the chart and is left out.
 # Octaves follow the guitar: bass on the low strings (G2 A2 B2 ...), top voice a tenth above.
-# Phrase A: Pollack marks the first bar "half" (the phrase is "two beats longer than three
-# measures"), so its two chords are written as a two-beat pickup. His lower-case "b" over "g" in
-# bar 3 is read as the B-over-G tenth an octave lower: the line climbs G/B, A/C, B/D and drops back
-# to G/B.
+# Phrase A: Pollack's "-half-" is typed over the D (over B), so that bar has two beats and the
+# phrase is "two beats longer than three measures". Timed from the isolated guitar on the record: the
+# three rising tenths are equal, two beats each, and the next chord comes straight after them.
+# His lower-case "b" over "g" in bar 3 is read as the B-over-G tenth an octave lower: the line climbs
+# G/B, A/C, B/D and drops back to G/B.
 # "X -" is a note held for the whole bar. In the last phrase Pollack leaves the bass blank under
 # the C-natural (V7) and types only a hold; read as the A carrying over from the bar before.
 # No chord symbols are typed, so the roman numerals go under the bass.
@@ -14,8 +15,8 @@
 key G
 
 system A phrase
-voice   B3 C4 | D4 | B3 - | - |
-bass    G2{I} A2 | B2 | G2 - | - |
+voice   B3*2 C4*2 | <2> D4 | B3 - | - |
+bass    G2{I}*2 A2*2 | <2> B2 | G2 - | - |
 
 system B phrases
 voice   | E4 G4 | F#4 A4 | G4 - | - |

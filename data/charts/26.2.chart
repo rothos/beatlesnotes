@@ -1,21 +1,20 @@
 # I Saw Her Standing There, verse mm. 9-16, Paul and John's two-part vocal (figure 26.2)
 # lyrics as typed by Pollack are omitted here
-# Pollack types the bars in quarter-note columns: B is a half note, C# and D# quarters, and so on.
-# A blank at the start of a bar holds the last note over (the G of "anoth-" into m. 11) or, in
-# mm. 12 and 15, leaves beat 1 empty: the next note comes in on beat 2.
+# Pollack types the bars in quarter-note columns. Where the record is quicker or earlier than his columns, the rhythm is timed
+# from the isolated voices, over the four sung verses that have this part: C# D# in m. 9 are eighths, F# G F# run up to the bar line of m. 11 (settled by ear), "whoo" fills the first half of m. 12, and the last E comes with the bar line. The notes that arrive half a beat
+# before a bar line (m. 10, m. 12 and the last bar) are written on it.
 # Octaves: Paul climbs B3 to G4 and comes back to E4 on "er", then makes the octave leap the essay
 # describes up to E5 on "whoo", and descends an octave to E4 on "there". John sits below him
 # throughout, joining him in unison on the G of "stand-ing" and on the final E.
 # The G in m. 13 (John) is the one Pollack marks ** : he isn't sure whether John sings G or G#.
-#? m. 12: "whoo" placed on beat 2 with the first E (beat 1 a rest, as typed); on the record it may start on the downbeat.
 #? m. 12: John's C chosen as C5 (a third under Paul's falsetto E5); it could be C4, a tenth under.
 #? m. 9: "So how" both sung on the half-note B, as typed; the record may split the syllables differently.
 key E
 
 system m. 9
-voice "Paul"   | B3*2 C#4 D#4 | E4*2 F#4 G4 | -*1 F#4 E4*2 |
-voice "John"   | G#3*2 G#3 A3 | B3*2 B3 C#4 | -*1 B3 A3*2 |
+voice "Paul"   | B3*2 C#4*0.5 D#4*1.5 | E4*2 F#4*0.5 G4*1 F#4*0.5 | -*0.5 E4*1.5 r*2 |
+voice "John"   | G#3*2 G#3*0.5 A3*1.5 | B3*2 B3*0.5 C#4*1 B3*0.5 | -*0.5 A3*1.5 r*2 |
 
 system m. 12
-voice "Paul"   | r E5 E5 E5 | E5*2 D5*2 | B4*3 G4 | r E4*3 |
-voice "John"   | r C5 C5 C5 | B4*2 G4*2 | F#4*3 G4 | r E4*3 |
+voice "Paul"   | E5*2.5 E5*0.5 E5*1 | E5*2 D5*2 | B4*3 G4 | E4*2 r*2 |
+voice "John"   | C5*2.5 C5*0.5 C5*1 | B4*2 G4*2 | F#4*3 G4 | E4*2 r*2 |

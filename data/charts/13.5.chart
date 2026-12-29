@@ -3,14 +3,16 @@
 # starting a minor third higher each bar, while the bass rises C Eb Gb A on the downbeats. Pollack
 # types the notes as a staircase graph, each held ("E-"), with a second bass note in each bar,
 # typed below the bassline under the upper voice's fourth note: so the bass drops a minor third
-# on beat 4 (C to A, Eb to C, Gb to Eb). In bar 4 the upper voice ends Bb B B# and the bass
-# Gb G G#, both squeezed into beat 4 (B# held longer, "B#--"), resolving to C# over A, typed after
-# the last bar line: that is the downbeat of the verse in A (fig. 13.6), added here as a fifth bar.
-# Beat placement follows the alignment of the two lines in the typed chart.
+# along with it (C to A, Eb to C, Gb to Eb). In bar 4 the upper voice ends Bb B B# and the bass
+# Gb G G#, resolving to C# over A, typed after the last bar line: that is the downbeat of the verse
+# in A (fig. 13.6), added here as a fifth bar.
+# The rhythm is timed from the isolated guitars and bass: in every bar the climb is quick (beat 1, a sixteenth later,
+# beat 2, the "and" of 2) and its last note is held, with the bass moving on the "and" of 2. In bar 4 the last
+# three steps are a beat apart, on the "and" of 2, 3 and 4.
 #? Octaves are my guess: upper voice from E4 (which takes it to C#6 at the end), bass from C3.
 #? It may well sit an octave lower on the record.
 key A
 
 system
-voice "Upper voice"   | E4 G4 Bb4 C#5 | G4 Bb4 C#5 E5 | Bb4 C#5 E5 G5 | C#5 E5 G5 Bb5*0.25 B5*0.25 B#5*0.5 | C#6 |
-bass "Bassline"       | C3*3 A2 | Eb3*3 C3 | Gb3*3 Eb3 | A3*3 Gb3*0.25 G3*0.25 G#3*0.5 | A3 |
+voice "Upper voice"   | E4*0.25 G4*0.75 Bb4*0.5 C#5*2.5 | G4*0.25 Bb4*0.75 C#5*0.5 E5*2.5 | Bb4*0.25 C#5*0.75 E5*0.5 G5*2.5 | C#5*0.25 E5*0.75 G5*0.5 Bb5*1 B5*1 B#5*0.5 | C#6 |
+bass "Bassline"       | C3*1.5 A2*2.5 | Eb3*1.5 C3*2.5 | Gb3*1.5 Eb3*2.5 | A3*1.5 Gb3*1 G3*1 G#3*0.5 | A3 |

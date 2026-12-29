@@ -2,8 +2,14 @@
 # lyrics as typed by Pollack are omitted here
 # The asterisks and numbers 1-6 under the notes mark the hidden upward scale G A B C D E, which runs
 # from the end of the first phrase into the second; they are shown as labels under those notes.
-# Pollack gives no rhythm: each phrase is one bar, one beat per note (<10> and <9>).
+# Pollack gives no rhythm. It is timed from the isolated voice over both verses. The five repeated notes that open each
+# phrase are one beat, then triplets against the slow beat; E D in the first phrase are written at the sung pitch. Each phrase takes
+# five of his own bars (as counted in figure 189.2). On the record there are three more silent bars
+# between the phrases; they are left out here.
 key C
 
 system
-voice "Tune"        | <10> G4 G4 G4 G4 G4 G4{*1} A4{*2} C5 E5 D5 | <9> B4{*3} B4 B4 B4 B4 B4 C5{*4} D5{*5} E5{*6} |
+voice "Tune"        | G4*1 G4*2/3 G4*2/3 G4*2/3 G4*1 | -*2 r*2 | r*3.5 G4{*1}*0.5 | A4{*2}*1 C5*2 E4*1 | D4*2 r*2 |
+
+system
+voice "Tune"        | B4{*3}*1 B4*2/3 B4*2/3 B4*2/3 B4*1 | -*2 r*2 | r*3.5 B4*0.5 | C5{*4}*1 D5{*5}*2.5 E5{*6}*0.5 | -*2 r*2 |

@@ -1,7 +1,7 @@
 # Think for Yourself, verse m. 2: tune, chord and bass (figure 80.4)
 # The bass holds D, then the marked slow triplet E D C (2/3 beat each) to B-flat. The essay puts
-# the bass's E (a 9-8 appoggiatura) at the moment the tune resolves B to A (6-5), so the tune's B
-# is given beats 1-2 and the two A's beats 3-4.
+# the bass's E (a 9-8 appoggiatura) at the moment the tune resolves B to A (6-5), but on the record the
+# tune reaches A a beat before that. Settled by ear: B A A evenly spaced, the second A together with the bass's E.
 # Pollack's chart runs on to the bass B-flat at the start of m. 3; the tune isn't typed there, and
 # the B-flat chord is taken from the verse chart (fig. 80.3).
 # Octaves checked against the record: an octave lower than first transcribed.
@@ -9,7 +9,7 @@
 key G
 
 system
-words              | word*2 or two_... | r |
-voice "Tune"       | B3*2 A3 A3 | r |
+words              | word*1 or*1 two_...*2 | r |
+voice "Tune"       | B3*1 A3*1 A3*2 | r |
 chords "Chords"    | d | Bb |
 bass "Bass"        | D2*2 E2*2/3 D2*2/3 C2*2/3 | Bb1 |

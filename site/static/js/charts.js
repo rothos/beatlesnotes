@@ -690,20 +690,22 @@
         o.connect(lp); lp.connect(sg); sg.connect(g); o.start(t);
         oscs.push(o); os.push(o);
       }
-      return { g, os, a, t };
+      return { g, os, a, t, m };
     });
   }
 
-  function release(voices, t) {
-    voices.forEach(({ g, os, a, t: t0 }) => {
-      const at = Math.max(t, t0 + 0.02);
+  // next: the notes that follow. One that repeats is cut off just before, or the two would run together
+  function release(voices, t, next = []) {
+    voices.forEach(({ g, os, a, t: t0, m }) => {
+      const again = next.some(([x]) => x === m), tail = again ? 0.04 : 0.25;
+      const at = Math.max(again ? t - 0.06 : t, t0 + 0.02);
       // fade from wherever the note's decay has got to: cancelling the decay alone would put the note
       // back at full volume, which sounds like a second hit. Redo the decay, stopping where the fade begins.
       g.gain.cancelScheduledValues(at);
       const k = Math.min(1, Math.max(0, (at - t0 - 0.012) / 0.338));
       if (at > t0 + 0.012) g.gain.exponentialRampToValueAtTime(a * Math.pow(0.45, k), at);
       else g.gain.setValueAtTime(a, at);
-      g.gain.exponentialRampToValueAtTime(0.0001, at + 0.25);
+      g.gain.exponentialRampToValueAtTime(0.0001, at + tail);
       os.forEach((o) => { try { o.stop(at + 0.3); } catch (e) { /* already stopped */ } });
     });
   }
@@ -900,7 +902,7 @@
         if (ev.kind === "rest") { if (tr.sounding) release(tr.sounding, t); tr.sounding = null; continue; }
         const h = sound(ev, tr);
         if (!h) continue;
-        if (tr.sounding) release(tr.sounding, t);
+        if (tr.sounding) release(tr.sounding, t, h.notes);
         tr.sounding = strike(bus, oscs, t, h.notes, h.vel);
       }
       if (next >= events.length && !finished && timeOf(total) < horizon) {
@@ -1142,6 +1144,13 @@
               (bt.rn2 ? `<span class="rn rn2">${prettyNumeral(bt.rn2)}</span>` : "") +
               (bt.note ? `<span class="bnote">${escapeHtml(bt.note)}</span>` : "") + `</span>`;
           }).join("");
+          // a short note or chord takes little room for its length: widen the bar until the letters don't run together
+          if (model.explicit && real) {
+            const all = bar.beats.reduce((t, x) => t + (x.dur || 0), 0);
+            const wide = (x) => x.chord ? Math.max((x.text || "").replace(/-(flat|sharp)/g, "#").length * 0.72, (x.rn || "").length * 0.46) + 0.4 : x.pitch !== undefined ? 1.2 + 1.05 * (x.text.match(/#|-flat|-sharp|-nat/g) || []).length : x.word ? x.text.length * 0.55 + 0.4 : 0;
+            const need = Math.max(0, ...bar.beats.slice(0, -1).filter((x) => x.dur).map((x) => (wide(x) * all) / x.dur));
+            if (need > beatsPerBar * 2.9) b.style.minWidth = `${Math.min(need + 1.2, 34).toFixed(1)}rem`;
+          }
           if (keyed) b.insertAdjacentHTML("afterbegin", `<span class="keys" aria-hidden="true"><span class="ch">&nbsp;</span>${sys.keys.map((k) => `<span class="rn">${escapeHtml(k)}</span>`).join("")}</span>`);
           r.appendChild(b);
         }
@@ -1229,7 +1238,7 @@
         // a passage that goes at its own speed on the record has its own tempo
         const own = JSON.parse(host.dataset.tempos || "{}")[f.dataset.fig];
         const bpm = Math.round(own || +host.dataset.bpm || 0);
-        render(f, { beatsPerBar: beats, bpm: bpm || 120, count: +host.dataset.count || 1, free: JSON.parse(host.dataset.free || "{}")[f.dataset.fig], recorded: !!bpm });
+        render(f, { beatsPerBar: beats, bpm: bpm || 120, count: JSON.parse(host.dataset.counts || "{}")[f.dataset.fig] || +host.dataset.count || 1, free: JSON.parse(host.dataset.free || "{}")[f.dataset.fig], recorded: !!bpm });
       });
       document.addEventListener("keydown", (e) => { if (e.key === "Escape") stop(); });
     };

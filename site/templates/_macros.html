@@ -4,7 +4,7 @@
   ('us_release', 'US release'), ('cd', 'CD'), ('with_billy_preston', 'With Billy Preston')
 ] %}
 
-{% macro tempo_attrs(rec) %}{% if rec %} data-bpm="{{ rec.bpm | round | int }}" data-count="{{ rec.count }}"{% if rec.charts %} data-tempos="{{ rec.charts | tojson_attr | safe }}"{% endif %}{% if rec.free %} data-free="{{ rec.free | tojson_attr | safe }}"{% endif %}{% endif %}{% endmacro %}
+{% macro tempo_attrs(rec) %}{% if rec %} data-bpm="{{ rec.bpm | round | int }}" data-count="{{ rec.count }}"{% if rec.counts %} data-counts="{{ rec.counts | tojson_attr | safe }}"{% endif %}{% if rec.charts %} data-tempos="{{ rec.charts | tojson_attr | safe }}"{% endif %}{% if rec.free %} data-free="{{ rec.free | tojson_attr | safe }}"{% endif %}{% endif %}{% endmacro %}
 
 {% macro keychip(k) -%}
 {% if k %}<span class="keychip {{ k.mode }}" style="--kc: {{ k.color }}" title="{{ k.label }}"></span>{% endif %}

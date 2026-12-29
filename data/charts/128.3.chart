@@ -1,5 +1,6 @@
 # The Inner Light, break (figure 128.3)
-# As fig. 128.1: one line, the instrumentation labels as bar marks, quarter-note columns. In bars
+# As fig. 128.1: one line, the instrumentation labels as bar marks, quarter-note columns. The crowded bar near the end is timed
+# from the record, as there: Eb on beat 4, then G Ab as two sixteenths. In bars
 # 3-4 the oboe plays a free riff after its G that Pollack draws as "/\/\/\"; it is shown as text.
 #? Octaves are a guess, matching fig. 128.1.
 key Eb
@@ -9,7 +10,7 @@ voice "Melody"   | [Harpsichord solo] Eb5 Db5 C5 Bb4 | Eb5 Db5 C5 Bb4 | [Oboe so
 words            | r | r | r /\/\/\/\/\/\*3 | /\/\/\/\/\/\/\/\ |
 
 system
-voice "Melody"   | [Harpsichord solo] Bb4 Ab4 G4 F4 | Ab4 G4 F4 Eb4 | [Duet in unison] Eb5 Db5 C5 Bb4 | Ab4 G4 F4*0.5 Eb4*0.5 G4*0.5 Ab4*0.5 |
+voice "Melody"   | [Harpsichord solo] Bb4 Ab4 G4 F4 | Ab4 G4 F4 Eb4 | [Duet in unison] Eb5 Db5 C5 Bb4 | Ab4*1 G4*1 F4*1 Eb4*0.5 G4*0.25 Ab4*0.25 |
 
 system
 voice "Melody"   | Bb4 | - |

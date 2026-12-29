@@ -1,14 +1,15 @@
 # I'm Looking Through You, the I-IV-ii bass lick (figure 85.3)
-# Bar 1 is lined up by the words: a beat of rest, then "I'm look- ing" one beat each. The bass and
-# chord A-flat sit under the rest and "I'm"; the bass D-flat and C fall under "look-" and "ing".
-# Bar 2 ("through you") splits equally.
+# Bar 1 is lined up by the words: a beat of rest, then "I'm look- ing". The bass and
+# chord A-flat sit under the rest and "I'm"; the bass D-flat falls under "look-", and its C just after "ing".
+# The tune's last three notes are timed from the isolated voice on the record: "ing" from the three phrases
+# with these words, bar 2 from all six phrases.
 # The bass makes downward counterpoint (D-flat C B-flat) against the rising tune.
 #? Octaves: tune C4 up to A-flat4 and bass A-flat2 to D-flat3 are chosen for range; check the tune's register against the record.
 key Ab
 
 system
 # lyrics as typed by Pollack are omitted here; x marks each sung syllable
-words "Sung rhythm" | r x x x | x x |
-voice "Tune"       | r C4 Db4 F4 | Ab4 F4 |
+words "Sung rhythm" | r*1 x*1 x*0.5 x*1.5 | x*1.5 x*2.5 |
+voice "Tune"       | r*1 C4*1 Db4*0.5 F4*1.5 | Ab4*1.5 F4*2.5 |
 bass "Bassline"    | Ab2*2 Db3 C3 | Bb2 |
 chords "Chords"    | Ab{I}*2 Db{IV}*2 | bb{ii} |

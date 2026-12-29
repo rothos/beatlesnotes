@@ -1,0 +1,13 @@
+# All You Need Is Love, refrain (figure 118.3)
+# Eight bars, counted 4 4 4 4 / 4 4 4 3 above the typed chart; the last bar is 3 beats.
+# Pollack types "I" in the chord row of the last bar (no roman numeral under it): read as G, the I.
+# The G/D in bar 6 is from the record.
+key G
+
+system
+chords              | G{I} a{ii7/11} | D{V} | G{I} a{ii7/11} | D{V} |
+
+system
+chords              | G{I} B{V-of-vi} | e{vi} G/D{I 6/4} | C{IV} D{V} | <3> G{I} |
+
+differs the e chord lasts half a bar, then G over a D in the bass leads down to C.

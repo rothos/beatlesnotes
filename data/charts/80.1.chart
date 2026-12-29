@@ -1,9 +1,11 @@
 # Think for Yourself, the refrain's tag line (figure 80.1)
 # Words over tune, one note per syllable; "you -----" holds over the B-flat and G.
+# The rhythm is timed from the isolated voice on the record, all four times the line is sung: settled by ear: the
+# last syllable starts on bar 3, B-flat then G.
 # Octaves checked against the record: an octave lower than first transcribed.
 key G
 
 system
 # lyrics as typed by Pollack are omitted here; x marks each sung syllable
-words "Sung rhythm" | x*1 x*0.5 x*1 x*1 x*0.5 | x*0.5 x*1 x*0.5 x*1 x*1 | x - |
-voice "Tune"   | G3*1 Bb3*0.5 G3*1 Bb3*1 G3*0.5 | F3*0.5 D3*1 D3*0.5 F3*1 G3*1 | Bb3 G3 |
+words "Sung rhythm" | x*1 x*0.5 x*0.5 x*1 x*1 | x*1 x*0.5 x*0.5 x*1 x*1 | x |
+voice "Tune"   | G3*1 Bb3*0.5 G3*0.5 Bb3*1 G3*1 | F3*1 D3*0.5 D3*0.5 F3*1 G3*1 | Bb3*0.5 G3*3.5 |

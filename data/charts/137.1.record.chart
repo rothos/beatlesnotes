@@ -1,0 +1,21 @@
+# Martha My Dear, intro/verse (figure 137.1)
+# Fourteen and a half bars: Pollack marks the first bar "half" (the first phrase is six beats
+# short), so its E-flat is written as a two-beat pickup. "A-flat 9" and "B-flat 7" are A-flat9 and
+# B-flat7.
+# The F in the second half of the g bar is from the record.
+key E-flat
+
+system
+caption the first bar is a half bar
+chords   E-flat{I}*2 | - | - D{V-of-iii} |
+
+system
+chords   | g{iii} F{V-of-V} | C{V-of-(V-of-V)} | F{V-of-V} | - |
+
+system
+chords   | B-flat{V} | A-flat9{IV} | B-flat7{V} | A-flat7{IV} |
+
+system
+chords   | B-flat7{V} | A-flat7{IV} | B-flat7{V} | - |
+
+differs the g chord lasts half a bar, and F fills the other half on the way to C.

@@ -1,0 +1,18 @@
+# I Saw Her Standing There, verse (figure 26.1): sixteen bars in four phrases
+# Pollack has a minor over a C in the bass (iv6/3) in bar 12; the C chord is from the record.
+key E
+
+system
+chords              | [1] E{I} | - | A{IV} | E{I} |
+
+system
+chords              | [5] - | - | B{V} | - |
+
+system
+chords              | [9] E{I} | -{**} | A{IV} | C{flat-VI} |
+
+system
+chords              | [13] E{I} | B{V} | E{I} | - |
+caption ** Paul often (not always) puts G# in the bass under the E of bar 10, stepping up to the A; in bar 12 he sustains a C
+
+differs bar 12 is a C chord, where he hears a minor over the same C in the bass.

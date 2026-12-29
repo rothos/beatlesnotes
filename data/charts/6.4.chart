@@ -1,10 +1,11 @@
 # Help!, intro: the outer voices under b -> G -> E (figure 6.4)
 # The top line rises chromatically F# G G# while the bass walks down B A G F# E. Laid out on the
-# intro's bars (fig. 6.2): b for two bars, G for two, then E; the bass takes one note a bar and the
-# top line changes with the chords. Pollack's "??" is his doubt about a numeral for the G chord.
+# intro's bars (fig. 6.2): b for two bars, G for two, then E; the top line changes
+# with the chords. The passing notes A and F# in the bass are timed from the isolated bass on the record: each comes halfway
+# through the second bar of its chord. The bass strikes its note again at the start of that bar (by ear). Pollack's "??" is his doubt about a numeral for the G chord.
 # Octaves: bass B2 down to E2; top line F#4-G#4.
 key A
 
 system
 voice "Top"      | F#4 | - | G4 | - | G#4 |
-bass "Bottom"    | B2{ii} | A2 | G2{??} | F#2 | E2{V} |
+bass "Bottom"    | B2{ii} | B2*2 A2*2 | G2{??} | G2*2 F#2*2 | E2{V} |
