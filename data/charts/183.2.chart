@@ -4,6 +4,7 @@
 # here: b7/D and A/C# a dotted quarter each, b on beat 3, A on the second eighth of m. 7, E on beat 3.
 # He types the chords as "b6/5" and "A6/3" (first-inversion b7 and A, over his D and C#).
 # Added: the bass E under the E chord in m. 7 (the chord root; his bassline stops at A).
+# Octaves checked against the record: an octave lower than first transcribed.
 key A
 
 system
@@ -12,7 +13,9 @@ chords      | A{I} | - | D{IV} | B{V-of-V} |
 system
 words       | r | 1 2 3 1 2 3 1 2 | 3 1 2 3 1 2 3 4 | r |
 chords      | A{I} | b7/D{ii 6/5}*1.5 A/C#{I 6/3}*1.5 b{ii}*1 | -*0.5 A{I}*1.5 E{V}*2 | A{I} |
-bass "Bassline" | r | D3*1.5 C#3*1.5 B2*1 | -*0.5 A2*1.5 E2*2 | r |
+bass "Bassline" | r | D2*1.5 C#2*1.5 B1*1 | -*0.5 A1*1.5 E1*2 | r |
 
 system
 chords      | E{V} |
+
+differs the bass E under the last chord of the 3+3+3+3+4 passage is added.

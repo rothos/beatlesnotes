@@ -2,14 +2,14 @@
 # Pollack counts the bars out above the chart (4 3 4 3 / 4 4 4 3); the 3-beat bars are marked <3>.
 # The Bassline moves in parallel tenths with the tune, as the essay says. "(V)" under the bass D in
 # bars 2 and 4 is a passing V over the e chord; "4/2" under the C in bar 7 makes the held D a V 4/2.
-#? Last bar: Pollack types five bass notes (B C D D E) in three beats; equal shares are used, but on
+#? Last bar: Pollack types five bass notes (B C D D E) in three beats, timed here by his columns; on
 #? the record this is probably the dotted D-E-G rising motif the essay describes. Check the rhythm.
 key G
 
 system
 chords              | G{I} D{V6/3} | <3> e{vi} | G{I} D{V6/3} | <3> e{vi} |
-bass "Bassline"     | G2 F#2 | <3> E2 D2{(V)} E2 | G2 F#2 | <3> E2 D2{(V)} E2 |
+bass "Bassline"     | G2 F#2 | <3> E2*2 D2{(V)}*0.5 E2*0.5 | G2 F#2 | <3> E2*2 D2{(V)}*0.5 E2*0.5 |
 
 system
-chords              | a{ii} e{vi6/3} | D{V} e{vi} | D{V} -{4/2} | <3> G{I6/3} D{V} |
-bass "Bassline"     | A2 G2 | F#2 E2 | D2 C2 | <3> B1 C2 D2 D2 E2 |
+chords              | a{ii} e{vi6/3} | D{V} e{vi} | D{V} -{4/2} | <3> G{I6/3}*2 D{V} |
+bass "Bassline"     | A2 G2 | F#2 E2 | D2 C2 | <3> B1*1 C2*0.5 D2*0.5 D2*0.5 E2*0.5 |

@@ -3,17 +3,19 @@
 # the chord row blank in mm. 3-4; m. 3 is the f chord held (his i7-), and m. 4 is his "some kind
 # of Major IV" with F in the bass (IV6/4 [?]), written here as Bb/F: an addition, not typed.
 # His upper middle line stops after "-" in m. 4 (no closing bar line); read as held.
-# Notes in a bar get equal shares.
-#? Octaves of the tune are a guess by nearest motion (F4 up to F5): check the leaps C5-F4 (m. 3) and Eb5-F4 (mm. 4-5) against the record.
+# The tune's rhythm follows the typed columns, to the nearest half beat.
+# Octaves checked against the record: an octave lower than first transcribed.
 #? Top line mm. 7-8 is blank in the typed chart; read as the F of "go" held.
 key F
 
 system
-voice "Top"      | F4 C5 C5 C5 C5 D5 | F5 Eb5 C5 C5 Bb4 | C5 F4 F4 Ab4 | Bb4 C5 C5 C5 Eb5 |
+voice "Top"      | F3*1 C4*0.5 C4*0.5 C4*1 C4*0.5 D4*0.5 | F4*0.5 Eb4*1 C4*0.5 C4*1 Bb3*1 | C4 F3 F3 Ab3 | Bb3*1 C4*0.5 C4*1 C4*1 Eb4*0.5 |
 voice "Middle"   | A4 G#4 | Ab4 | - | - |
 voice "Middle"   | F4 E4 | Eb4 D4 | Eb4 | D4 |
 chords "Chords"  | F{I} C{V5+} | f{i} | -{i7-} | Bb/F{IV6/4 [?]} |
 
 system
-voice "Top"      | F4 Ab4 | F4 | - | - |
+voice "Top"      | F3 Ab3 | F3 | - | - |
 chords "Chords"  | f{i} | Bb{IV} | f{i} | Bb{IV} |
+
+differs the Bb/F chord in bar 4 is added. He leaves the space blank and calls it “some kind of Major IV” in the text.

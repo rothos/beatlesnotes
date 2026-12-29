@@ -4,14 +4,13 @@
 # before the bass jumps down to E to put the chord in root position.
 # Each typed bass note with its dash ("C-") is read as a quarter note, four to the bar.
 # Pollack's second key line: G is also flat-VII in A, the pivot back to the home key.
-#? Bass octave chosen for range (C3 up to B3, then down a fifth to E3); the record may sit an octave lower.
+# Octaves checked against the record: an octave lower than first transcribed.
 key C
 
 system
-chords              | [3X] C{I} | G{V} | C{I} | G{V; A: flat-VII} |
-bass "Bassline"     | C3 E3 F3 F#3 | G3 F3 E3 D3 | C3 E3 F3 F#3 | G3 G#3 A3 A#3 |
-caption the first two bars are played three times
+chords              | [3X] C{I} | G{V} :| C{I} | G{V; A: flat-VII} |
+bass "Bassline"     | C2 E2 F2 F#2 | G2 F2 E2 D2 | C2 E2 F2 F#2 | G2 G#2 A2 A#2 |
 
 system
 chords              | E{A: V6/4} | E{V} |
-bass "Bassline"     | B3 | E3 |
+bass "Bassline"     | B2 | E2 |

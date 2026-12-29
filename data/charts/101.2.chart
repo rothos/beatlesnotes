@@ -3,18 +3,19 @@
 # voices of the piano (Middle 2 above Middle 1) and the chords, most of them over B in the bass.
 # Pollack's "b-min" is written b, "B-Maj" B. His 9 -> 8 and 3 -> 4 -> 3 marks are kept as labels
 # under the chords of the bars where they occur.
-# Notes run together in the typing ("BA AG#", "AG#F#") are separate notes, equal shares.
-#? Octaves: top line read as the vocal at B4-F#4, inner voices just below (F#4, D4); check against the record, the vocal may lie an octave lower with the piano voices above it.
+# The rhythm follows the typed columns, two to a beat: "B A G#" are beats 1, 2 and 3; notes run together ("BA", "AG#F#") are eighths.
+# Octaves: the top line is at the sung pitch on the record (B3-F#3). The inner voices are kept just below it,
+# as first transcribed; they weren't checked separately.
 key A
 
 system
-voice "Top"        | B4 | C#5 B4 | B4 A4 | B4 A4 A4 G#4 |
-voice "Middle 2"   | F#4 | Fn4 | E4 | F#4 |
-voice "Middle 1"   | Dn4 | - | C#4 | D#4 |
+voice "Top"        | B3 | C#4 B3 | B3 A3 | B3*0.5 A3*1.5 A3*0.5 G#3*1.5 |
+voice "Middle 2"   | F#3 | Fn3 | E3 | F#3 |
+voice "Middle 1"   | Dn3 | - | C#3 | D#3 |
 chords "Chords"    | b | b-dim{9 -> 8} | A | B{9 -> 8} |
 
 system
-voice "Top"        | A4 G#4 F#4 | B4 A4 G#4 | B4 A4 A4 | - |
-voice "Middle 2"   | - | Fn4 | E4 | - |
-voice "Middle 1"   | Dn4 | - | C#4 D4 | C#4 |
+voice "Top"        | A3*0.5 G#3*0.5 F#3*3 | B3*1 A3*1 G#3*2 | B3*1 A3*1 A3*2 | - |
+voice "Middle 2"   | - | Fn3 | E3 | - |
+voice "Middle 1"   | Dn3 | - | C#3 D3 | C#3 |
 chords "Chords"    | b | b-dim | A{9 -> 8, 3 -> 4 -> 3} | - |

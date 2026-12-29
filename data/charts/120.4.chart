@@ -2,16 +2,19 @@
 # The refrain's first six bars, then the bass slides down chromatically A-flat G G-flat F under the
 # held A-flat chord (Pollack: the passing harmonies get no numerals) to IV7 and I.
 # Added: the bass C under the final C (not typed). Bass octaves chosen for range.
+# Octaves checked against the record: an octave lower than first transcribed.
 key C
 
 system
 chords             | C{I} | - | a{vi} | - |
-bass "Bass"        | C3 | B2 | A2 | G2 |
+bass "Bass"        | C2 | B1 | A1 | G1 |
 
 system
 chords             | F{IV} | A-flat{flat-VI} | - | - |
-bass "Bass"        | F2 | Ab2 | - | G2 |
+bass "Bass"        | F1 | Ab1 | - | G1 |
 
 system
 chords             | - | F{IV7} | C{I} | - |
-bass "Bass"        | Gb2 | F2 | C3 | - |
+bass "Bass"        | Gb1 | F1 | C2 | - |
+
+differs the bass C under the last chord is added.

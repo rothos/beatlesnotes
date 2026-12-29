@@ -5,14 +5,15 @@
 # The last bar is the switch to 4/4, counted "D 2 3 4" in the typed chart. Pollack says the 3/4
 # quarter equals the new eighth, so that bar is written 8 of the old beats long, each count 2 beats.
 #? Check that the 4/4 bar really lasts 8 of the bridge's 3/4 beats when played (tempo change).
+# Octaves checked against the record: an octave lower than first transcribed.
 meter 3/4
 key Bb
 
 system
-voice "Melody"   | D5 | - | - | - | - | - | - Bb4 | - |
+voice "Melody"   | D4 | - | - | - | - | - | - Bb3 | - |
 chords           | B-flat{I} | - | C{V-of-V} | - | F{V} | - | B-flat{I} | - |
 
 system
-voice "Melody"   | D5 | - | - | - C5 B4 | <8> A4*2 -*2 -*2 -*2 |
+voice "Melody"   | D4 | - | - | - C4 B3 | <8> A3*2 -*2 -*2 -*2 |
 chords           | C{V-of-V = G: IV} | - | G{G: I} | - | <8> D{G: V}*8 |
 words            | r | r | r | r | <8> 1*2 2*2 3*2 4*2 |

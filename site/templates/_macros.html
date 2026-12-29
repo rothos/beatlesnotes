@@ -4,6 +4,8 @@
   ('us_release', 'US release'), ('cd', 'CD'), ('with_billy_preston', 'With Billy Preston')
 ] %}
 
+{% macro tempo_attrs(rec) %}{% if rec %} data-bpm="{{ rec.bpm | round | int }}" data-count="{{ rec.count }}"{% if rec.charts %} data-tempos="{{ rec.charts | tojson_attr | safe }}"{% endif %}{% if rec.free %} data-free="{{ rec.free | tojson_attr | safe }}"{% endif %}{% endif %}{% endmacro %}
+
 {% macro keychip(k) -%}
 {% if k %}<span class="keychip {{ k.mode }}" style="--kc: {{ k.color }}" title="{{ k.label }}"></span>{% endif %}
 {%- endmacro %}
@@ -17,6 +19,11 @@
     <dd>{% if k == 'key' %}{{ keychip(part.key_info) }}{% endif %}{{ meta[k] }}</dd>
   </div>
   {% endfor %}
+  {% set rec = part.rec %}
+  {% if rec %}
+  <div class="meta-db"><dt>Tempo</dt><dd>{{ rec.bpm | round | int }} bpm{% for v in rec.versions or [] %}; {{ v.bpm | round | int }} bpm on {{ v.title }}{% endfor %}</dd></div>
+  {% if rec.cents | abs >= 20 %}<div class="meta-db"><dt>Pitch</dt><dd>{% if part.sounds %}{{ part.sounds }}{% else %}About {{ rec.cents | abs }} cents {{ 'flat' if rec.cents < 0 else 'sharp' }} of the key given{% endif %}</dd></div>{% endif %}
+  {% endif %}
   {% set f = part.facts %}
   {% if f %}
   {% if f.writer and not meta.composer and f.writer_group != 'other' %}<div class="meta-db"><dt>Mainly written by</dt><dd>{{ f.writer }}</dd></div>{% endif %}
@@ -25,7 +32,7 @@
   {% if f.billboard %}<div class="meta-db"><dt>Billboard</dt><dd>No. {{ f.billboard }} of the Beatles’ 50 biggest US hits</dd></div>{% endif %}
   {% endif %}
 </dl>
-{% if f %}<p class="meta-src">Key, meter, form and dates are Pollack’s. {% if f.vocal or f.duration %}Writer, vocal, length and chart place come from the <a href="about.html#facts">Beatles DB</a>.{% endif %}</p>{% endif %}
+{% if f %}<p class="meta-src">Key, meter, form and dates are Pollack’s. {% if rec %}Tempo{% if rec.cents | abs >= 20 %} and pitch are{% else %} is{% endif %} <a href="about.html#tempo">measured from the record</a>. {% endif %}{% if f.vocal or f.duration %}Writer, vocal, length and chart place come from the <a href="about.html#facts">Beatles DB</a>.{% endif %}</p>{% endif %}
 {% endmacro %}
 
 {% macro form_strip(part) %}

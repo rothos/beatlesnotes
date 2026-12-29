@@ -1,0 +1,2252 @@
+{
+ "source": "Measured from the records with beat_this (beats) and librosa (pitch, chroma); see tools/audio/",
+ "songs": [
+  {
+   "essay": "aditl",
+   "part": "q1",
+   "title": "Sgt. Pepper's Lonely Hearts Club Band (Reprise)",
+   "track": "12 Sgt Peppers..(Reprise)",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "bpm": 118.6,
+   "count": 1.0,
+   "cents": -2,
+   "seconds": 79,
+   "charts": {
+    "117.2": 79
+   }
+  },
+  {
+   "essay": "aditl",
+   "part": "q2",
+   "title": "A Day In The Life",
+   "track": "13 A Day In The Life",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "bpm": 82.1,
+   "count": 1.0,
+   "cents": -16,
+   "seconds": 337,
+   "charts": {
+    "117.2": 79
+   }
+  },
+  {
+   "essay": "ag",
+   "part": "main",
+   "title": "Another Girl",
+   "track": "05 Another Girl",
+   "album": "Help!",
+   "bpm": 88.5,
+   "count": 2.0,
+   "cents": -47,
+   "seconds": 125
+  },
+  {
+   "essay": "ahdn",
+   "part": "main",
+   "title": "A Hard Day's Night",
+   "track": "01 A Hard Day's Night",
+   "album": "A Hard Day's Night",
+   "bpm": 138.4,
+   "count": 1.0,
+   "cents": 6,
+   "seconds": 154
+  },
+  {
+   "essay": "aigtd",
+   "part": "main",
+   "title": "All I've Got To Do",
+   "track": "02 All I've Got To Do",
+   "album": "With The Beatles",
+   "bpm": 119.8,
+   "count": 1.0,
+   "cents": -17,
+   "seconds": 123
+  },
+  {
+   "essay": "ailh",
+   "part": "main",
+   "title": "And I Love Her",
+   "track": "05 And I Love Her",
+   "album": "A Hard Day's Night",
+   "bpm": 113.4,
+   "count": 1.0,
+   "cents": -5,
+   "seconds": 150,
+   "charts": {
+    "3.1": 118.5
+   }
+  },
+  {
+   "essay": "aml",
+   "part": "main",
+   "title": "All My Loving",
+   "track": "03 All My Loving",
+   "album": "With The Beatles",
+   "bpm": 155.1,
+   "count": 1.0,
+   "cents": -9,
+   "seconds": 128
+  },
+  {
+   "essay": "amw",
+   "part": "main",
+   "title": "Ask Me Why",
+   "track": "06 Ask Me Why",
+   "album": "Please Please Me",
+   "bpm": 134.5,
+   "count": 1.0,
+   "cents": -34,
+   "seconds": 147
+  },
+  {
+   "essay": "ataa",
+   "part": "main",
+   "title": "Any Time At All",
+   "track": "08 Any Time At All",
+   "album": "A Hard Day's Night",
+   "bpm": 141.1,
+   "count": 1.0,
+   "cents": 14,
+   "seconds": 131
+  },
+  {
+   "essay": "atn",
+   "part": "main",
+   "title": "All Together Now",
+   "track": "03 All Together Now",
+   "album": "Yellow Submarine",
+   "bpm": 191.9,
+   "count": 1.0,
+   "cents": -25,
+   "seconds": 131
+  },
+  {
+   "essay": "atu",
+   "part": "main",
+   "title": "Across The Universe",
+   "track": "03 Across The Universe",
+   "album": "Let It Be",
+   "bpm": 152.7,
+   "count": 1.0,
+   "cents": -83,
+   "seconds": 228
+  },
+  {
+   "essay": "aybcs",
+   "part": "main",
+   "title": "And Your Bird Can Sing",
+   "track": "09 And Your Bird Can Sing",
+   "album": "Revolver",
+   "bpm": 132.7,
+   "count": 1.0,
+   "cents": -9,
+   "seconds": 120
+  },
+  {
+   "essay": "aynil",
+   "part": "main",
+   "title": "All You Need Is Love",
+   "track": "11 All You Need Is Love",
+   "album": "Magical Mystery Tour",
+   "bpm": 104.8,
+   "count": 1.0,
+   "cents": 4,
+   "seconds": 230,
+   "charts": {
+    "118.1": 93.8,
+    "118.2": 96.5
+   }
+  },
+  {
+   "essay": "b",
+   "part": "main",
+   "title": "Birthday",
+   "track": "01 Birthday",
+   "album": "The Beatles (White Album)",
+   "bpm": 139.0,
+   "count": 1.0,
+   "cents": 12,
+   "seconds": 163
+  },
+  {
+   "essay": "b3",
+   "part": "main",
+   "title": "Blackbird",
+   "track": "11 Blackbird",
+   "album": "The Beatles (White Album)",
+   "bpm": 94.1,
+   "count": 1.0,
+   "cents": -11,
+   "seconds": 138
+  },
+  {
+   "essay": "b4",
+   "part": "main",
+   "title": "Because",
+   "track": "08 Because",
+   "album": "Abbey Road",
+   "bpm": 80.6,
+   "count": 1.0,
+   "cents": 8,
+   "seconds": 166,
+   "charts": {
+    "184.1": 78,
+    "184.3": 83.4
+   }
+  },
+  {
+   "essay": "bftbomk",
+   "part": "main",
+   "title": "Being For The Benefit Of Mr. Kite",
+   "track": "07 Being For The Benefit Of Mr Kite",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "bpm": 111.7,
+   "count": 1.0,
+   "cents": -8,
+   "seconds": 158
+  },
+  {
+   "essay": "bib",
+   "part": "main",
+   "title": "Baby's In Black",
+   "track": "03 Baby's In Black",
+   "album": "Beatles For Sale",
+   "bpm": 67.6,
+   "count": 3.0,
+   "cents": -6,
+   "seconds": 125
+  },
+  {
+   "essay": "bitu",
+   "part": "main",
+   "title": "Back In The USSR",
+   "track": "01 Back In The U.S.S.R.",
+   "album": "The Beatles (White Album)",
+   "bpm": 142.4,
+   "count": 1.0,
+   "cents": 13,
+   "seconds": 163
+  },
+  {
+   "essay": "bjw",
+   "part": "main",
+   "title": "Blue Jay Way",
+   "track": "04 Blue Jay Way",
+   "album": "Magical Mystery Tour",
+   "bpm": 76,
+   "count": 1.0,
+   "cents": -5,
+   "seconds": 235
+  },
+  {
+   "essay": "byarm",
+   "part": "main",
+   "title": "Baby You're A Rich Man",
+   "track": "10 Baby You're A Rich Man",
+   "album": "Magical Mystery Tour",
+   "bpm": 97.1,
+   "count": 1.0,
+   "cents": -29,
+   "seconds": 181
+  },
+  {
+   "essay": "cbc",
+   "part": "main",
+   "title": "Cry Baby Cry",
+   "track": "11 Cry Baby Cry",
+   "album": "The Beatles (White Album)",
+   "bpm": 76.7,
+   "count": 2.0,
+   "cents": 6,
+   "seconds": 182
+  },
+  {
+   "essay": "cbml",
+   "part": "main",
+   "title": "Can't Buy Me Love",
+   "track": "07 Can't Buy Me Love",
+   "album": "A Hard Day's Night",
+   "bpm": 171.4,
+   "count": 1.0,
+   "cents": 21,
+   "seconds": 132,
+   "charts": {
+    "45.1": 179.5
+   }
+  },
+  {
+   "essay": "ct",
+   "part": "main",
+   "title": "Come Together",
+   "track": "01 Come Together",
+   "album": "Abbey Road",
+   "bpm": 83.2,
+   "count": 1.0,
+   "cents": 4,
+   "seconds": 260
+  },
+  {
+   "essay": "ctw",
+   "part": "main",
+   "title": "Carry That Weight",
+   "track": "15 Carry That Weight",
+   "album": "Abbey Road",
+   "bpm": 84.2,
+   "count": 2.0,
+   "cents": 5,
+   "seconds": 96
+  },
+  {
+   "essay": "dap",
+   "part": "main",
+   "title": "Dig A Pony",
+   "track": "02 Dig A Pony",
+   "album": "Let It Be",
+   "bpm": 116.1,
+   "count": 1.0,
+   "cents": 7,
+   "seconds": 235,
+   "charts": {
+    "168.1": 120.8
+   }
+  },
+  {
+   "essay": "dbm",
+   "part": "main",
+   "title": "Don't Bother Me",
+   "track": "04 Don't Bother Me",
+   "album": "With The Beatles",
+   "bpm": 170.8,
+   "count": 1.0,
+   "cents": -12,
+   "seconds": 148
+  },
+  {
+   "essay": "di",
+   "part": "main",
+   "title": "Dig It",
+   "track": "05 Dig It",
+   "album": "Let It Be",
+   "bpm": 156.1,
+   "count": 1.0,
+   "cents": 4,
+   "seconds": 50
+  },
+  {
+   "essay": "dlmd",
+   "part": "main",
+   "title": "Don't Let Me Down",
+   "track": "10 Don't Let Me Down",
+   "album": "Past Masters",
+   "bpm": 75.7,
+   "count": 1.0,
+   "cents": -5,
+   "seconds": 216,
+   "charts": {
+    "162.2": 78.5,
+    "162.3": 78.5
+   }
+  },
+  {
+   "essay": "dmc",
+   "part": "main",
+   "title": "Drive My Car",
+   "track": "01 Drive My Car",
+   "album": "Rubber Soul",
+   "bpm": 122.5,
+   "count": 1.0,
+   "cents": -2,
+   "seconds": 149
+  },
+  {
+   "essay": "dp",
+   "part": "main",
+   "title": "Dear Prudence",
+   "track": "02 Dear Prudence",
+   "album": "The Beatles (White Album)",
+   "bpm": 75.4,
+   "count": 1.0,
+   "cents": -13,
+   "seconds": 236
+  },
+  {
+   "essay": "dpmb",
+   "part": "main",
+   "title": "Don't Pass Me By",
+   "track": "14 Don't Pass Me By",
+   "album": "The Beatles (White Album)",
+   "bpm": 84.9,
+   "count": 2.0,
+   "cents": -29,
+   "seconds": 230
+  },
+  {
+   "essay": "dr",
+   "part": "main",
+   "title": "Doctor Robert",
+   "track": "11 Doctor Robert",
+   "album": "Revolver",
+   "bpm": 163.8,
+   "count": 1.0,
+   "cents": 0,
+   "seconds": 134
+  },
+  {
+   "essay": "dt",
+   "part": "main",
+   "title": "Day Tripper",
+   "track": "01 Day Tripper",
+   "album": "Past Masters",
+   "bpm": 137.8,
+   "count": 1.0,
+   "cents": 6,
+   "seconds": 169
+  },
+  {
+   "essay": "dywtkas",
+   "part": "main",
+   "title": "Do You Want To Know A Secret",
+   "track": "11 Do You Want To Know A Secret",
+   "album": "Please Please Me",
+   "bpm": 124.3,
+   "count": 1.0,
+   "cents": -38,
+   "seconds": 117,
+   "free": {
+    "32.1": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      3.02
+     ],
+     [
+      6,
+      3.93
+     ],
+     [
+      8,
+      6.48
+     ],
+     [
+      12,
+      9.18
+     ],
+     [
+      14,
+      10.83
+     ],
+     [
+      16,
+      14.2
+     ]
+    ]
+   },
+   "charts": {
+    "32.1": 67.6
+   }
+  },
+  {
+   "essay": "edaw",
+   "part": "main",
+   "title": "Eight Days A Week",
+   "track": "08 Eight Days A Week",
+   "album": "Beatles For Sale",
+   "bpm": 138.5,
+   "count": 1.0,
+   "cents": -7,
+   "seconds": 164
+  },
+  {
+   "essay": "egsthefmamm",
+   "part": "main",
+   "title": "Everybody's Got Something To Hide Except For Me And My Monkey",
+   "track": "04 Everybody's Got Something To Hide Except Me And My Monkey",
+   "album": "The Beatles (White Album)",
+   "bpm": 117.4,
+   "count": 2.0,
+   "cents": -5,
+   "seconds": 145
+  },
+  {
+   "essay": "elt",
+   "part": "main",
+   "title": "Every Little Thing",
+   "track": "11 Every Little Thing",
+   "album": "Beatles For Sale",
+   "bpm": 123.2,
+   "count": 1.0,
+   "cents": -6,
+   "seconds": 124
+  },
+  {
+   "essay": "er",
+   "part": "main",
+   "title": "Eleanor Rigby",
+   "track": "02 Eleanor Rigby",
+   "album": "Revolver",
+   "bpm": 137.8,
+   "count": 1.0,
+   "cents": 4,
+   "seconds": 127
+  },
+  {
+   "essay": "fah",
+   "part": "main",
+   "title": "Fixing A Hole",
+   "track": "05 Fixing A Hole",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "bpm": 114.3,
+   "count": 1.0,
+   "cents": -17,
+   "seconds": 157,
+   "charts": {
+    "110.2": 106.2,
+    "110.1": 103
+   }
+  },
+  {
+   "essay": "fmty",
+   "part": "main",
+   "title": "From Me To You",
+   "track": "02 From Me To You",
+   "album": "Past Masters",
+   "bpm": 136.4,
+   "count": 1.0,
+   "cents": -9,
+   "seconds": 117
+  },
+  {
+   "essay": "fno",
+   "part": "main",
+   "title": "For No One",
+   "track": "10 For No One",
+   "album": "Revolver",
+   "bpm": 162.1,
+   "count": 1.0,
+   "cents": 19,
+   "seconds": 120,
+   "charts": {
+    "99.2": 167.0
+   }
+  },
+  {
+   "essay": "foth",
+   "part": "main",
+   "title": "The Fool On The Hill",
+   "track": "02 The Fool On The Hill",
+   "album": "Magical Mystery Tour",
+   "bpm": 72.4,
+   "count": 1.0,
+   "cents": -3,
+   "seconds": 179
+  },
+  {
+   "essay": "fyb",
+   "part": "main",
+   "title": "For You Blue",
+   "track": "11 For You Blue",
+   "album": "Let It Be",
+   "bpm": 128.3,
+   "count": 1.0,
+   "cents": 0,
+   "seconds": 152
+  },
+  {
+   "essay": "g",
+   "part": "main",
+   "title": "Girl",
+   "track": "09 Girl",
+   "album": "Rubber Soul",
+   "bpm": 96.5,
+   "count": 1.0,
+   "cents": -10,
+   "seconds": 152
+  },
+  {
+   "essay": "gb",
+   "part": "main",
+   "title": "Getting Better",
+   "track": "04 Getting Better",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "bpm": 122.2,
+   "count": 1.0,
+   "cents": -6,
+   "seconds": 168,
+   "charts": {
+    "109.1": 115
+   }
+  },
+  {
+   "essay": "gb2",
+   "part": "main",
+   "title": "Get Back",
+   "track": "12 Get Back",
+   "album": "Let It Be",
+   "bpm": 123.1,
+   "count": 1.0,
+   "cents": 6,
+   "seconds": 189
+  },
+  {
+   "essay": "gds",
+   "part": "main",
+   "title": "Good Day Sunshine",
+   "track": "08 Good Day Sunshine",
+   "album": "Revolver",
+   "bpm": 117.2,
+   "count": 1.0,
+   "cents": -15,
+   "seconds": 129
+  },
+  {
+   "essay": "gmgm",
+   "part": "q1",
+   "title": "Good Morning, Good Morning",
+   "track": "11 Good Morning Good Morning",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "bpm": 121.9,
+   "count": 1.0,
+   "cents": 0,
+   "seconds": 161
+  },
+  {
+   "essay": "gn",
+   "part": "main",
+   "title": "Good Night",
+   "track": "13 Good Night",
+   "album": "The Beatles (White Album)",
+   "bpm": 66.0,
+   "count": 2.0,
+   "cents": -7,
+   "seconds": 194,
+   "charts": {
+    "156.1": 63.6,
+    "156.5": 68.2
+   }
+  },
+  {
+   "essay": "go",
+   "part": "main",
+   "title": "Glass Onion",
+   "track": "03 Glass Onion",
+   "album": "The Beatles (White Album)",
+   "bpm": 120.7,
+   "count": 1.0,
+   "cents": -5,
+   "seconds": 138
+  },
+  {
+   "essay": "gs",
+   "part": "main",
+   "title": "Golden Slumbers",
+   "track": "14 Golden Slumbers",
+   "album": "Abbey Road",
+   "bpm": 81.0,
+   "count": 2.0,
+   "cents": 5,
+   "seconds": 92
+  },
+  {
+   "essay": "gtgyiml",
+   "part": "main",
+   "title": "Got To Get You Into My Life",
+   "track": "13 Got To Get You Into My Life",
+   "album": "Revolver",
+   "bpm": 136.6,
+   "count": 1.0,
+   "cents": 4,
+   "seconds": 149
+  },
+  {
+   "essay": "h",
+   "part": "main",
+   "title": "Help!",
+   "track": "01 Help!",
+   "album": "Help!",
+   "bpm": 94.9,
+   "count": 2.0,
+   "cents": -17,
+   "seconds": 140
+  },
+  {
+   "essay": "hb",
+   "part": "main",
+   "title": "Hey Bulldog",
+   "track": "04 Hey Bulldog",
+   "album": "Yellow Submarine",
+   "bpm": 101.4,
+   "count": 1.0,
+   "cents": -67,
+   "seconds": 191
+  },
+  {
+   "essay": "hcts",
+   "part": "main",
+   "title": "Here Comes The Sun",
+   "track": "07 Here Comes The Sun",
+   "album": "Abbey Road",
+   "bpm": 128.8,
+   "count": 1.0,
+   "cents": 30,
+   "seconds": 186
+  },
+  {
+   "essay": "hg",
+   "part": "main",
+   "title": "Hello Goodbye",
+   "track": "07 Hello Goodbye",
+   "album": "Magical Mystery Tour",
+   "bpm": 99.5,
+   "count": 2.0,
+   "cents": -9,
+   "seconds": 209
+  },
+  {
+   "essay": "hiawg",
+   "part": "main",
+   "title": "Happiness Is A Warm Gun",
+   "track": "08 Happiness Is A Warm Gun",
+   "album": "The Beatles (White Album)",
+   "bpm": 139.3,
+   "count": 1.0,
+   "cents": 3,
+   "seconds": 165
+  },
+  {
+   "essay": "hj",
+   "part": "main",
+   "title": "Hey Jude",
+   "track": "07 Hey Jude",
+   "album": "Past Masters",
+   "bpm": 74.1,
+   "count": 1.0,
+   "cents": 0,
+   "seconds": 430
+  },
+  {
+   "essay": "hm",
+   "part": "main",
+   "title": "Her Majesty",
+   "track": "17 Her Majesty",
+   "album": "Abbey Road",
+   "bpm": 108.3,
+   "count": 2.0,
+   "cents": 15,
+   "seconds": 26
+  },
+  {
+   "essay": "hmt",
+   "part": "main",
+   "title": "Hold Me Tight",
+   "track": "09 Hold Me Tight",
+   "album": "With The Beatles",
+   "bpm": 135.8,
+   "count": 1.0,
+   "cents": -22,
+   "seconds": 152
+  },
+  {
+   "essay": "hp",
+   "part": "main",
+   "title": "Honey Pie",
+   "track": "09 Honey Pie",
+   "album": "The Beatles (White Album)",
+   "bpm": 143.9,
+   "count": 1.0,
+   "cents": 6,
+   "seconds": 161,
+   "charts": {
+    "152.1": 72
+   }
+  },
+  {
+   "essay": "hs",
+   "part": "main",
+   "title": "Helter Skelter",
+   "track": "06 Helter Skelter",
+   "album": "The Beatles (White Album)",
+   "bpm": 83.8,
+   "count": 2.0,
+   "cents": -4,
+   "seconds": 270
+  },
+  {
+   "essay": "htae",
+   "part": "main",
+   "title": "Here, There, And Everywhere",
+   "track": "05 Here, There And Everywhere",
+   "album": "Revolver",
+   "bpm": 82.9,
+   "count": 1.0,
+   "cents": -19,
+   "seconds": 145,
+   "free": {
+    "96.1": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      1.68
+     ],
+     [
+      4,
+      3.58
+     ],
+     [
+      8,
+      6.32
+     ],
+     [
+      12,
+      8.16
+     ],
+     [
+      16,
+      9.7
+     ]
+    ]
+   },
+   "charts": {
+    "96.1": 99.0
+   }
+  },
+  {
+   "essay": "ial",
+   "part": "main",
+   "title": "I'm A Loser",
+   "track": "02 I'm A Loser",
+   "album": "Beatles For Sale",
+   "bpm": 89.9,
+   "count": 2.0,
+   "cents": 6,
+   "seconds": 150
+  },
+  {
+   "essay": "iatm",
+   "part": "main",
+   "title": "It's All Too Much",
+   "track": "05 It's All Too Much",
+   "album": "Yellow Submarine",
+   "bpm": 113.7,
+   "count": 1.0,
+   "cents": 2,
+   "seconds": 385
+  },
+  {
+   "essay": "iatw",
+   "part": "main",
+   "title": "I Am The Walrus",
+   "track": "06 I Am The Walrus",
+   "album": "Magical Mystery Tour",
+   "bpm": 86.0,
+   "count": 1.0,
+   "cents": -5,
+   "seconds": 276,
+   "charts": {
+    "121.7": 89.5
+   }
+  },
+  {
+   "essay": "ibb",
+   "part": "main",
+   "title": "I'll Be Back",
+   "track": "13 I'll Be Back",
+   "album": "A Hard Day's Night",
+   "bpm": 124.1,
+   "count": 1.0,
+   "cents": 5,
+   "seconds": 144
+  },
+  {
+   "essay": "ici",
+   "part": "main",
+   "title": "I'll Cry Instead",
+   "track": "09 I'll Cry Instead",
+   "album": "A Hard Day's Night",
+   "bpm": 96.6,
+   "count": 2.0,
+   "cents": -11,
+   "seconds": 106
+  },
+  {
+   "essay": "icyn",
+   "part": "main",
+   "title": "I Call Your Name",
+   "track": "11 I Call Your Name",
+   "album": "Past Masters",
+   "bpm": 126.0,
+   "count": 1.0,
+   "cents": 14,
+   "seconds": 129
+  },
+  {
+   "essay": "id",
+   "part": "main",
+   "title": "I'm Down",
+   "track": "18 I'm Down",
+   "album": "Past Masters",
+   "bpm": 163.8,
+   "count": 1.0,
+   "cents": -7,
+   "seconds": 154
+  },
+  {
+   "essay": "idwtstp",
+   "part": "main",
+   "title": "I Don't Want To Spoil The Party",
+   "track": "12 I Don't Want To Spoil The Party",
+   "album": "Beatles For Sale",
+   "bpm": 95.6,
+   "count": 2.0,
+   "cents": 13,
+   "seconds": 154
+  },
+  {
+   "essay": "iff",
+   "part": "main",
+   "title": "I Feel Fine",
+   "track": "14 I Feel Fine",
+   "album": "Past Masters",
+   "bpm": 179.9,
+   "count": 1.0,
+   "cents": 2,
+   "seconds": 140
+  },
+  {
+   "essay": "ifts",
+   "part": "main",
+   "title": "I'll Follow The Sun",
+   "track": "05 I'll Follow The Sun",
+   "album": "Beatles For Sale",
+   "bpm": 133.7,
+   "count": 1.0,
+   "cents": 5,
+   "seconds": 109
+  },
+  {
+   "essay": "igaf",
+   "part": "main",
+   "title": "I've Got A Feeling",
+   "track": "08 I've Got A Feeling",
+   "album": "Let It Be",
+   "bpm": 82.9,
+   "count": 2.0,
+   "cents": 4,
+   "seconds": 218
+  },
+  {
+   "essay": "igy",
+   "part": "main",
+   "title": "I'll Get You",
+   "track": "05 I'll Get You",
+   "album": "Past Masters",
+   "bpm": 125.8,
+   "count": 1.0,
+   "cents": -26,
+   "seconds": 126
+  },
+  {
+   "essay": "ihjtdwy",
+   "part": "main",
+   "title": "I'm Happy Just To Dance With You",
+   "track": "04 I'm Happy Just To Dance With You",
+   "album": "A Hard Day's Night",
+   "bpm": 132.1,
+   "count": 1.0,
+   "cents": 7,
+   "seconds": 116
+  },
+  {
+   "essay": "iif",
+   "part": "main",
+   "title": "If I Fell",
+   "track": "03 If I Fell",
+   "album": "A Hard Day's Night",
+   "bpm": 108.7,
+   "count": 1.0,
+   "cents": 0,
+   "seconds": 139
+  },
+  {
+   "essay": "iins",
+   "part": "main",
+   "title": "If I Needed Someone",
+   "track": "13 If I Needed Someone",
+   "album": "Rubber Soul",
+   "bpm": 127.5,
+   "count": 1.0,
+   "cents": 5,
+   "seconds": 142
+  },
+  {
+   "essay": "ijsaf",
+   "part": "main",
+   "title": "I've Just Seen A Face",
+   "track": "12 I`ve Just Seen A Face",
+   "album": "Help!",
+   "bpm": 120.6,
+   "count": 2.0,
+   "cents": -22,
+   "seconds": 125
+  },
+  {
+   "essay": "ilty",
+   "part": "main",
+   "title": "I'm Looking Through You",
+   "track": "10 I'm Looking Through You",
+   "album": "Rubber Soul",
+   "bpm": 85.7,
+   "count": 2.0,
+   "cents": -4,
+   "seconds": 146
+  },
+  {
+   "essay": "iml",
+   "part": "main",
+   "title": "In My Life",
+   "track": "11 In My Life",
+   "album": "Rubber Soul",
+   "bpm": 103.4,
+   "count": 1.0,
+   "cents": 14,
+   "seconds": 146,
+   "charts": {
+    "86.3": 106.9
+   }
+  },
+  {
+   "essay": "imm",
+   "part": "main",
+   "title": "I Me Mine",
+   "track": "04 I Me Mine",
+   "album": "Let It Be",
+   "bpm": 183.0,
+   "count": 1.0,
+   "cents": -3,
+   "seconds": 146,
+   "charts": {
+    "170.1": 170
+   }
+  },
+  {
+   "essay": "iny",
+   "part": "main",
+   "title": "I Need You",
+   "track": "04 I Need You",
+   "album": "Help!",
+   "bpm": 136.4,
+   "count": 1.0,
+   "cents": -38,
+   "seconds": 149
+  },
+  {
+   "essay": "iol",
+   "part": "main",
+   "title": "It's Only Love",
+   "track": "09 It's Only Love",
+   "album": "Help!",
+   "bpm": 113.1,
+   "count": 1.0,
+   "cents": -20,
+   "seconds": 116
+  },
+  {
+   "essay": "ios",
+   "part": "main",
+   "title": "I'm Only Sleeping",
+   "track": "03 I'm Only Sleeping",
+   "album": "Revolver",
+   "bpm": 103.1,
+   "count": 1.0,
+   "cents": -79,
+   "seconds": 180
+  },
+  {
+   "essay": "ishkb",
+   "part": "main",
+   "title": "I Should Have Known Better",
+   "track": "02 I Should Have Known Better",
+   "album": "A Hard Day's Night",
+   "bpm": 130.8,
+   "count": 1.0,
+   "cents": -3,
+   "seconds": 163
+  },
+  {
+   "essay": "ishst",
+   "part": "main",
+   "title": "I Saw Her Standing There",
+   "track": "01 I Saw Her Standing There",
+   "album": "Please Please Me",
+   "bpm": 160.2,
+   "count": 1.0,
+   "cents": -14,
+   "seconds": 174
+  },
+  {
+   "essay": "ist",
+   "part": "main",
+   "title": "I'm So Tired",
+   "track": "10 I'm So Tired",
+   "album": "The Beatles (White Album)",
+   "bpm": 71.5,
+   "count": 2.0,
+   "cents": -6,
+   "seconds": 123,
+   "charts": {
+    "138.1": 68.9
+   }
+  },
+  {
+   "essay": "iw",
+   "part": "main",
+   "title": "I Will",
+   "track": "16 I Will",
+   "album": "The Beatles (White Album)",
+   "bpm": 103.2,
+   "count": 1.0,
+   "cents": -10,
+   "seconds": 106
+  },
+  {
+   "essay": "iwbl",
+   "part": "main",
+   "title": "It Won't Be Long",
+   "track": "01 It Won't Be Long",
+   "album": "With The Beatles",
+   "bpm": 133.6,
+   "count": 1.0,
+   "cents": -13,
+   "seconds": 133
+  },
+  {
+   "essay": "iwbym",
+   "part": "main",
+   "title": "I Wanna Be Your Man",
+   "track": "11 I Wanna Be Your Man",
+   "album": "With The Beatles",
+   "bpm": 99.1,
+   "count": 2.0,
+   "cents": -5,
+   "seconds": 120
+  },
+  {
+   "essay": "iwthyh",
+   "part": "main",
+   "title": "I Want To Hold Your Hand",
+   "track": "06 I Want To Hold Your Hand",
+   "album": "Past Masters",
+   "bpm": 131.0,
+   "count": 1.0,
+   "cents": -3,
+   "seconds": 147
+  },
+  {
+   "essay": "iwtty",
+   "part": "main",
+   "title": "I Want To Tell You",
+   "track": "12 I Want To Tell You",
+   "album": "Revolver",
+   "bpm": 126.9,
+   "count": 1.0,
+   "cents": 2,
+   "seconds": 148
+  },
+  {
+   "essay": "iwyssh",
+   "part": "main",
+   "title": "I Want You (She's So Heavy)",
+   "track": "06 I Want You (She's So Heavy)",
+   "album": "Abbey Road",
+   "bpm": 143.0,
+   "count": 1.0,
+   "cents": -3,
+   "seconds": 467,
+   "free": {
+    "182.1": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      8.97
+     ],
+     [
+      10,
+      13.2
+     ]
+    ]
+   },
+   "charts": {
+    "182.2": 116.4,
+    "182.1": 45.5
+   }
+  },
+  {
+   "essay": "j",
+   "part": "main",
+   "title": "Julia",
+   "track": "17 Julia",
+   "album": "The Beatles (White Album)",
+   "bpm": 67.2,
+   "count": 2.0,
+   "cents": 3,
+   "seconds": 177
+  },
+  {
+   "essay": "lc",
+   "part": "main",
+   "title": "Little Child",
+   "track": "05 Little Me",
+   "album": "With The Beatles",
+   "bpm": 151.2,
+   "count": 1.0,
+   "cents": 3,
+   "seconds": 106
+  },
+  {
+   "essay": "lib",
+   "part": "main",
+   "title": "Let It Be",
+   "track": "06 Let It Be",
+   "album": "Let It Be",
+   "bpm": 69.1,
+   "count": 2.0,
+   "cents": 4,
+   "seconds": 243,
+   "charts": {
+    "165.1": 72.7,
+    "165.2": 72.9
+   }
+  },
+  {
+   "essay": "litswd",
+   "part": "main",
+   "title": "Lucy In The Sky With Diamonds",
+   "track": "03 Lucy In The Sky With Diamonds",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "bpm": 136.6,
+   "count": 1.0,
+   "cents": -13,
+   "seconds": 208,
+   "charts": {
+    "108.4": 97.4,
+    "108.5": 97.4,
+    "108.1": 121,
+    "108.2": 126
+   }
+  },
+  {
+   "essay": "lll",
+   "part": "main",
+   "title": "Long, Long, Long",
+   "track": "07 Long, Long, Long",
+   "album": "The Beatles (White Album)",
+   "bpm": 105.1,
+   "count": 1.0,
+   "cents": -5,
+   "seconds": 186,
+   "charts": {
+    "151.1": 110
+   }
+  },
+  {
+   "essay": "lm",
+   "part": "main",
+   "title": "Lady Madonna",
+   "track": "05 Lady Madonna",
+   "album": "Past Masters",
+   "bpm": 109.1,
+   "count": 2.0,
+   "cents": -22,
+   "seconds": 138
+  },
+  {
+   "essay": "lmd",
+   "part": "main",
+   "title": "Love Me Do",
+   "track": "01 Love Me Do",
+   "album": "Past Masters",
+   "bpm": 143.0,
+   "count": 1.0,
+   "cents": -13,
+   "seconds": 146
+  },
+  {
+   "essay": "lr",
+   "part": "main",
+   "title": "Lovely Rita",
+   "track": "10 Lovely Rita",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "bpm": 87.7,
+   "count": 2.0,
+   "cents": -56,
+   "seconds": 162
+  },
+  {
+   "essay": "m1",
+   "part": "main",
+   "title": "Misery",
+   "track": "02 Misery",
+   "album": "Please Please Me",
+   "bpm": 133.4,
+   "count": 1.0,
+   "cents": -33,
+   "seconds": 109
+  },
+  {
+   "essay": "m4",
+   "part": "main",
+   "title": "Michelle",
+   "track": "07 Michelle",
+   "album": "Rubber Soul",
+   "bpm": 118.2,
+   "count": 1.0,
+   "cents": 6,
+   "seconds": 162
+  },
+  {
+   "essay": "mmd",
+   "part": "main",
+   "title": "Martha My Dear",
+   "track": "09 Martha My Dear",
+   "album": "The Beatles (White Album)",
+   "bpm": 89.0,
+   "count": 2.0,
+   "cents": 6,
+   "seconds": 149
+  },
+  {
+   "essay": "mmfrag",
+   "part": "main",
+   "title": "“Maggie Mae” and other “Get Back” session fragments",
+   "track": "07 Maggie Mae",
+   "album": "Let It Be",
+   "bpm": 167.1,
+   "count": 2.0,
+   "cents": -16,
+   "seconds": 40
+  },
+  {
+   "essay": "mmm",
+   "part": "main",
+   "title": "Mean Mr Mustard",
+   "track": "11 Mean Mr. Mustard",
+   "album": "Abbey Road",
+   "bpm": 100.5,
+   "count": 1.0,
+   "cents": -6,
+   "seconds": 67
+  },
+  {
+   "essay": "mmt",
+   "part": "main",
+   "title": "Magical Mystery Tour",
+   "track": "01 Magical Mystery Tour",
+   "album": "Magical Mystery Tour",
+   "bpm": 84.3,
+   "count": 2.0,
+   "cents": -16,
+   "seconds": 170
+  },
+  {
+   "essay": "mns",
+   "part": "main",
+   "title": "Mother Nature's Son",
+   "track": "03 Mother Nature's Son",
+   "album": "The Beatles (White Album)",
+   "bpm": 84.9,
+   "count": 2.0,
+   "cents": -22,
+   "seconds": 168
+  },
+  {
+   "essay": "msh",
+   "part": "main",
+   "title": "Maxwell's Silver Hammer",
+   "track": "03 Maxwell's Silver Hammer",
+   "album": "Abbey Road",
+   "bpm": 131.4,
+   "count": 1.0,
+   "cents": 9,
+   "seconds": 208
+  },
+  {
+   "essay": "nast",
+   "part": "main",
+   "title": "Not A Second Time",
+   "track": "13 Not A Second Time",
+   "album": "With The Beatles",
+   "bpm": 124.9,
+   "count": 1.0,
+   "cents": -16,
+   "seconds": 127
+  },
+  {
+   "essay": "nm",
+   "part": "main",
+   "title": "Nowhere Man",
+   "track": "04 Nowhere Man",
+   "album": "Rubber Soul",
+   "bpm": 121.1,
+   "count": 1.0,
+   "cents": -51,
+   "seconds": 164
+  },
+  {
+   "essay": "nr",
+   "part": "main",
+   "title": "No Reply",
+   "track": "01 No Reply",
+   "album": "Beatles For Sale",
+   "bpm": 124.6,
+   "count": 1.0,
+   "cents": 7,
+   "seconds": 136
+  },
+  {
+   "essay": "nw",
+   "part": "main",
+   "title": "Norwegian Wood (This Bird Has Flown)",
+   "track": "02 Norwegian Wood (The Bird Has Flown)",
+   "album": "Rubber Soul",
+   "bpm": 178.8,
+   "count": 1.0,
+   "cents": 4,
+   "seconds": 125
+  },
+  {
+   "essay": "oa909",
+   "part": "main",
+   "title": "One After 909",
+   "track": "09 One After 909",
+   "album": "Let It Be",
+   "bpm": 91.1,
+   "count": 2.0,
+   "cents": 5,
+   "seconds": 174
+  },
+  {
+   "essay": "oans",
+   "part": "main",
+   "title": "Only A Northern Song",
+   "track": "02 Only A Northern Song",
+   "album": "Yellow Submarine",
+   "bpm": 105.9,
+   "count": 1.0,
+   "cents": -7,
+   "seconds": 204,
+   "charts": {
+    "157.2": 97.8,
+    "157.1": 97
+   }
+  },
+  {
+   "essay": "obs",
+   "part": "main",
+   "title": "Old Brown Shoe",
+   "track": "12 Old Brown Shoe",
+   "album": "Past Masters",
+   "bpm": 142.9,
+   "count": 1.0,
+   "cents": -5,
+   "seconds": 199
+  },
+  {
+   "essay": "od",
+   "part": "main",
+   "title": "Oh! Darling",
+   "track": "04 Oh! Darling",
+   "album": "Abbey Road",
+   "bpm": 57.7,
+   "count": 1.0,
+   "cents": -27,
+   "seconds": 207
+  },
+  {
+   "essay": "og",
+   "part": "main",
+   "title": "Octopus's Garden",
+   "track": "05 Octopus's Garden",
+   "album": "Abbey Road",
+   "bpm": 92.1,
+   "count": 2.0,
+   "cents": -9,
+   "seconds": 171,
+   "charts": {
+    "181.4": 95.1
+   }
+  },
+  {
+   "essay": "oo",
+   "part": "main",
+   "title": "Ob-La-Di, Ob-La-Da",
+   "track": "04 Ob-La-Di, Ob-La-Da",
+   "album": "The Beatles (White Album)",
+   "bpm": 113.2,
+   "count": 1.0,
+   "cents": -83,
+   "seconds": 189
+  },
+  {
+   "essay": "p",
+   "part": "main",
+   "title": "Piggies",
+   "track": "12 Piggies",
+   "album": "The Beatles (White Album)",
+   "bpm": 92.8,
+   "count": 2.0,
+   "cents": -110,
+   "seconds": 124,
+   "charts": {
+    "140.1": 89
+   }
+  },
+  {
+   "essay": "pl",
+   "part": "main",
+   "title": "Penny Lane",
+   "track": "09 Penny Lane",
+   "album": "Magical Mystery Tour",
+   "bpm": 113.2,
+   "count": 1.0,
+   "cents": -19,
+   "seconds": 181
+  },
+  {
+   "essay": "pp",
+   "part": "main",
+   "title": "Polythene Pam",
+   "track": "12 Polythene Pam",
+   "album": "Abbey Road",
+   "bpm": 166.5,
+   "count": 1.0,
+   "cents": 5,
+   "seconds": 73,
+   "charts": {
+    "187.1": 155
+   }
+  },
+  {
+   "essay": "ppm",
+   "part": "main",
+   "title": "Please Please Me",
+   "track": "07 Please Please Me",
+   "album": "Please Please Me",
+   "bpm": 139.6,
+   "count": 1.0,
+   "cents": -28,
+   "seconds": 121
+  },
+  {
+   "essay": "psily",
+   "part": "main",
+   "title": "P.S. I Love You",
+   "track": "09 P.S. I Love You",
+   "album": "Please Please Me",
+   "bpm": 134.2,
+   "count": 1.0,
+   "cents": 1,
+   "seconds": 124
+  },
+  {
+   "essay": "pw_and_r",
+   "part": "q1",
+   "title": "Paperback Writer",
+   "track": "03 Paperback Writer",
+   "album": "Past Masters",
+   "bpm": 157.5,
+   "count": 1.0,
+   "cents": -19,
+   "seconds": 139
+  },
+  {
+   "essay": "pw_and_r",
+   "part": "q2",
+   "title": "Rain",
+   "track": "04 Rain",
+   "album": "Past Masters",
+   "bpm": 107.2,
+   "count": 1.0,
+   "cents": -39,
+   "seconds": 181,
+   "charts": {
+    "91.3": 112.4,
+    "91.4": 112.8
+   }
+  },
+  {
+   "essay": "r",
+   "part": "main",
+   "title": "“Revolution” and “Revolution 1”",
+   "track": "08 Revolution",
+   "album": "Past Masters",
+   "bpm": 121.2,
+   "count": 1.0,
+   "cents": -51,
+   "seconds": 205,
+   "versions": [
+    {
+     "title": "“Revolution 1”",
+     "bpm": 100.2
+    }
+   ]
+  },
+  {
+   "essay": "rfyl",
+   "part": "main",
+   "title": "Run For Your Life",
+   "track": "14 Run For Your Life",
+   "album": "Rubber Soul",
+   "bpm": 88.5,
+   "count": 2.0,
+   "cents": -14,
+   "seconds": 141
+  },
+  {
+   "essay": "rr",
+   "part": "main",
+   "title": "Rocky Raccoon",
+   "track": "13 Rocky Raccoon",
+   "album": "The Beatles (White Album)",
+   "bpm": 79.2,
+   "count": 2.0,
+   "cents": -18,
+   "seconds": 213
+  },
+  {
+   "essay": "s",
+   "part": "main",
+   "title": "Something",
+   "track": "02 Something",
+   "album": "Abbey Road",
+   "bpm": 66.4,
+   "count": 2.0,
+   "cents": -4,
+   "seconds": 182,
+   "charts": {
+    "178.1": 64.1
+   }
+  },
+  {
+   "essay": "saw",
+   "part": "main",
+   "title": "She's A Woman",
+   "track": "15 She's A Woman",
+   "album": "Past Masters",
+   "bpm": 88.9,
+   "count": 2.0,
+   "cents": 5,
+   "seconds": 183
+  },
+  {
+   "essay": "scittbw",
+   "part": "main",
+   "title": "She Came In Through The Bathroom Window",
+   "track": "13 She Came In Through The Bathroom Window",
+   "album": "Abbey Road",
+   "bpm": 80.9,
+   "count": 2.0,
+   "cents": 10,
+   "seconds": 119
+  },
+  {
+   "essay": "sff",
+   "part": "main",
+   "title": "Strawberry Fields Forever",
+   "track": "08 Strawberry Fields Forever",
+   "album": "Magical Mystery Tour",
+   "bpm": 99.5,
+   "count": 1.0,
+   "cents": -13,
+   "seconds": 247,
+   "charts": {
+    "105.1": 90.6,
+    "105.3": 90.5
+   }
+  },
+  {
+   "essay": "sk",
+   "part": "main",
+   "title": "Sun King",
+   "track": "10 Sun King",
+   "album": "Abbey Road",
+   "bpm": 75.2,
+   "count": 1.0,
+   "cents": -9,
+   "seconds": 146
+  },
+  {
+   "essay": "slh",
+   "part": "main",
+   "title": "She's Leaving Home",
+   "track": "06 She's Leaving Home",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "bpm": 127.0,
+   "count": 0.333,
+   "cents": -15,
+   "seconds": 215
+  },
+  {
+   "essay": "sly",
+   "part": "main",
+   "title": "She Loves You",
+   "track": "04 She Loves You",
+   "album": "Past Masters",
+   "bpm": 150.9,
+   "count": 1.0,
+   "cents": -22,
+   "seconds": 141,
+   "charts": {
+    "5.2": 157.8
+   }
+  },
+  {
+   "essay": "splhcb",
+   "part": "main",
+   "title": "Sgt. Pepper's Lonely Hearts Club Band",
+   "track": "01 Sgt Peppers Lonely Hearts Club Band",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "bpm": 95.9,
+   "count": 1.0,
+   "cents": -22,
+   "seconds": 123
+  },
+  {
+   "essay": "ss",
+   "part": "main",
+   "title": "Sexy Sadie",
+   "track": "05 Sexy Sadie",
+   "album": "The Beatles (White Album)",
+   "bpm": 75.4,
+   "count": 2.0,
+   "cents": -7,
+   "seconds": 195,
+   "charts": {
+    "149.1": 79
+   }
+  },
+  {
+   "essay": "ssss",
+   "part": "main",
+   "title": "She Said She Said",
+   "track": "07 She Said She Said",
+   "album": "Revolver",
+   "bpm": 105.8,
+   "count": 1.0,
+   "cents": 23,
+   "seconds": 156
+  },
+  {
+   "essay": "st",
+   "part": "main",
+   "title": "Savoy Truffle",
+   "track": "10 Savoy Truffle",
+   "album": "The Beatles (White Album)",
+   "bpm": 120.9,
+   "count": 1.0,
+   "cents": -7,
+   "seconds": 174
+  },
+  {
+   "essay": "t",
+   "part": "main",
+   "title": "Taxman",
+   "track": "01 Taxman",
+   "album": "Revolver",
+   "bpm": 133.9,
+   "count": 1.0,
+   "cents": 15,
+   "seconds": 159
+  },
+  {
+   "essay": "tap",
+   "part": "main",
+   "title": "There's A Place",
+   "track": "13 There's A Place",
+   "album": "Please Please Me",
+   "bpm": 141.4,
+   "count": 1.0,
+   "cents": -21,
+   "seconds": 110
+  },
+  {
+   "essay": "tb",
+   "part": "main",
+   "title": "This Boy",
+   "track": "07 This Boy",
+   "album": "Past Masters",
+   "bpm": 73.7,
+   "count": 1.0,
+   "cents": -24,
+   "seconds": 136
+  },
+  {
+   "essay": "tbojay",
+   "part": "main",
+   "title": "The Ballad Of John And Yoko",
+   "track": "11 The Ballad Of John And Yoko",
+   "album": "Past Masters",
+   "bpm": 135.4,
+   "count": 1.0,
+   "cents": -15,
+   "seconds": 180
+  },
+  {
+   "essay": "tcsobb",
+   "part": "main",
+   "title": "The Continuing Story Of Bungalow Bill",
+   "track": "06 The Continuing Story Of Bungalow Bill",
+   "album": "The Beatles (White Album)",
+   "bpm": 114.9,
+   "count": 1.0,
+   "cents": -8,
+   "seconds": 194,
+   "charts": {
+    "135.2": 75.5
+   }
+  },
+  {
+   "essay": "te",
+   "part": "main",
+   "title": "The End",
+   "track": "16 The End",
+   "album": "Abbey Road",
+   "bpm": 124.1,
+   "count": 1.0,
+   "cents": 22,
+   "seconds": 142
+  },
+  {
+   "essay": "tfy",
+   "part": "main",
+   "title": "Think For Yourself",
+   "track": "05 Think For Yourself",
+   "album": "Rubber Soul",
+   "bpm": 130.4,
+   "count": 1.0,
+   "cents": -6,
+   "seconds": 139
+  },
+  {
+   "essay": "til",
+   "part": "main",
+   "title": "The Inner Light",
+   "track": "06 The Inner Light",
+   "album": "Past Masters",
+   "bpm": 103.2,
+   "count": 1.0,
+   "cents": 2,
+   "seconds": 156,
+   "charts": {
+    "128.2": 95.9
+   }
+  },
+  {
+   "essay": "tlawr",
+   "part": "main",
+   "title": "The Long And Winding Road",
+   "track": "10 The Long And Winding Road",
+   "album": "Let It Be",
+   "bpm": 66.3,
+   "count": 2.0,
+   "cents": 2,
+   "seconds": 218,
+   "charts": {
+    "175.2": 68.5
+   }
+  },
+  {
+   "essay": "tmw",
+   "part": "main",
+   "title": "Tell Me Why",
+   "track": "06 Tell Me Why",
+   "album": "A Hard Day's Night",
+   "bpm": 154.8,
+   "count": 1.0,
+   "cents": 6,
+   "seconds": 129
+  },
+  {
+   "essay": "tmwys",
+   "part": "main",
+   "title": "Tell Me What You See",
+   "track": "11 Tell Me What You See",
+   "album": "Help!",
+   "bpm": 136.2,
+   "count": 1.0,
+   "cents": -9,
+   "seconds": 158
+  },
+  {
+   "essay": "tnb",
+   "part": "main",
+   "title": "The Night Before",
+   "track": "02 The Night Before",
+   "album": "Help!",
+   "bpm": 169.7,
+   "count": 1.0,
+   "cents": -18,
+   "seconds": 155
+  },
+  {
+   "essay": "tnk",
+   "part": "main",
+   "title": "Tomorrow Never Knows",
+   "track": "14 Tomorrow Never Knows",
+   "album": "Revolver",
+   "bpm": 126.2,
+   "count": 1.0,
+   "cents": -2,
+   "seconds": 180
+  },
+  {
+   "essay": "tou",
+   "part": "main",
+   "title": "Two Of Us",
+   "track": "01 Two Of Us",
+   "album": "Let It Be",
+   "bpm": 109.4,
+   "count": 1.0,
+   "cents": -1,
+   "seconds": 217
+  },
+  {
+   "essay": "ttr",
+   "part": "main",
+   "title": "Ticket To Ride",
+   "track": "07 Ticket To Ride",
+   "album": "Help!",
+   "bpm": 123.8,
+   "count": 1.0,
+   "cents": -38,
+   "seconds": 190
+  },
+  {
+   "essay": "tw",
+   "part": "main",
+   "title": "The Word",
+   "track": "06 The Word",
+   "album": "Rubber Soul",
+   "bpm": 121.1,
+   "count": 1.0,
+   "cents": -12,
+   "seconds": 163
+  },
+  {
+   "essay": "twst",
+   "part": "main",
+   "title": "Things We Said Today",
+   "track": "10 Things We Said Today",
+   "album": "A Hard Day's Night",
+   "bpm": 137.2,
+   "count": 1.0,
+   "cents": -7,
+   "seconds": 155
+  },
+  {
+   "essay": "tyg",
+   "part": "main",
+   "title": "Thank You Girl",
+   "track": "03 Thank You Girl",
+   "album": "Past Masters",
+   "bpm": 137.7,
+   "count": 1.0,
+   "cents": -15,
+   "seconds": 124
+  },
+  {
+   "essay": "w",
+   "part": "main",
+   "title": "Wait",
+   "track": "12 Wait",
+   "album": "Rubber Soul",
+   "bpm": 127.6,
+   "count": 1.0,
+   "cents": -13,
+   "seconds": 135
+  },
+  {
+   "essay": "walhfmf",
+   "part": "main",
+   "title": "With A Little Help From Friends",
+   "track": "02 With A Little Help From My Friends",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "bpm": 112.1,
+   "count": 1.0,
+   "cents": 6,
+   "seconds": 164
+  },
+  {
+   "essay": "wcwio",
+   "part": "main",
+   "title": "We Can Work It Out",
+   "track": "02 We Can Work It Out",
+   "album": "Past Masters",
+   "bpm": 108.5,
+   "count": 2.0,
+   "cents": -6,
+   "seconds": 135,
+   "charts": {
+    "1.1": 102.9
+   }
+  },
+  {
+   "essay": "wdwdiitr",
+   "part": "main",
+   "title": "Why Don't We Do It In The Road?",
+   "track": "15 Why Don't We Do It In The Road_",
+   "album": "The Beatles (White Album)",
+   "bpm": 94.0,
+   "count": 2.0,
+   "cents": 0,
+   "seconds": 101
+  },
+  {
+   "essay": "wgo",
+   "part": "main",
+   "title": "What Goes On?",
+   "track": "08 What Goes On",
+   "album": "Rubber Soul",
+   "bpm": 97.1,
+   "count": 2.0,
+   "cents": 1,
+   "seconds": 169
+  },
+  {
+   "essay": "whp",
+   "part": "main",
+   "title": "Wild Honey Pie",
+   "track": "05 Wild Honey Pie",
+   "album": "The Beatles (White Album)",
+   "bpm": 89.5,
+   "count": 2.0,
+   "cents": -56,
+   "seconds": 53
+  },
+  {
+   "essay": "wigh",
+   "part": "main",
+   "title": "When I Get Home",
+   "track": "11 When I Get Home",
+   "album": "A Hard Day's Night",
+   "bpm": 126.2,
+   "count": 1.0,
+   "cents": 5,
+   "seconds": 137
+  },
+  {
+   "essay": "wisf",
+   "part": "main",
+   "title": "When I'm Sixty-Four",
+   "track": "09 When I'm Sixty-Four",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "bpm": 141.0,
+   "count": 1.0,
+   "cents": -5,
+   "seconds": 158
+  },
+  {
+   "essay": "wmggw",
+   "part": "main",
+   "title": "While My Guitar Gently Weeps",
+   "track": "07 While My Guitar Gently Weeps",
+   "album": "The Beatles (White Album)",
+   "bpm": 115.3,
+   "count": 1.0,
+   "cents": 5,
+   "seconds": 285
+  },
+  {
+   "essay": "wyd",
+   "part": "main",
+   "title": "What You're Doing",
+   "track": "13 What You're Doing",
+   "album": "Beatles For Sale",
+   "bpm": 128.9,
+   "count": 1.0,
+   "cents": -2,
+   "seconds": 150,
+   "charts": {
+    "63.1": 133
+   }
+  },
+  {
+   "essay": "y",
+   "part": "main",
+   "title": "Yesterday",
+   "track": "13 Yesterday",
+   "album": "Help!",
+   "bpm": 96.5,
+   "count": 1.0,
+   "cents": -10,
+   "seconds": 126
+  },
+  {
+   "essay": "yb",
+   "part": "main",
+   "title": "Yer Blues",
+   "track": "02 Yer Blues",
+   "album": "The Beatles (White Album)",
+   "bpm": 152.6,
+   "count": 0.333,
+   "cents": -12,
+   "seconds": 240
+  },
+  {
+   "essay": "ycdt",
+   "part": "main",
+   "title": "You Can't Do That",
+   "track": "12 You Can't Do That",
+   "album": "A Hard Day's Night",
+   "bpm": 129.0,
+   "count": 1.0,
+   "cents": 19,
+   "seconds": 155
+  },
+  {
+   "essay": "ygthyla",
+   "part": "main",
+   "title": "You've Got To Hide Your Love Away",
+   "track": "03 You've Got To Hide Your Love Away",
+   "album": "Help!",
+   "bpm": 184.6,
+   "count": 1.0,
+   "cents": -36,
+   "seconds": 129
+  },
+  {
+   "essay": "ygtltg",
+   "part": "main",
+   "title": "You're Going To Lose That Girl",
+   "track": "06 You're Going To Lose That Girl",
+   "album": "Help!",
+   "bpm": 132.1,
+   "count": 1.0,
+   "cents": -21,
+   "seconds": 139,
+   "charts": {
+    "7.1": 126
+   }
+  },
+  {
+   "essay": "yii",
+   "part": "main",
+   "title": "Yes It Is",
+   "track": "17 Yes It Is",
+   "album": "Past Masters",
+   "bpm": 66.3,
+   "count": 1.0,
+   "cents": -14,
+   "seconds": 162
+  },
+  {
+   "essay": "ykmnlutn",
+   "part": "main",
+   "title": "You Know My Name (Look Up The Number)",
+   "track": "15 You Know My Name (Look Up The Number)",
+   "album": "Past Masters",
+   "bpm": 118.6,
+   "count": 1.0,
+   "cents": 1,
+   "seconds": 260,
+   "charts": {
+    "166.1": 88.4,
+    "166.3": 88.7,
+    "166.6": 88.7
+   }
+  },
+  {
+   "essay": "ylmtm",
+   "part": "main",
+   "title": "You Like Me Too Much",
+   "track": "10 You Like Me Too Much",
+   "album": "Help!",
+   "bpm": 176.5,
+   "count": 1.0,
+   "cents": -9,
+   "seconds": 157,
+   "free": {
+    "68.1": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      3.97
+     ],
+     [
+      12,
+      5.36
+     ],
+     [
+      16,
+      6.99
+     ],
+     [
+      24,
+      9.22
+     ]
+    ]
+   },
+   "charts": {
+    "68.1": 156.2
+   }
+  },
+  {
+   "essay": "ymsk",
+   "part": "main",
+   "title": "Your Mother Should Know",
+   "track": "05 Your Mother Should Know",
+   "album": "Magical Mystery Tour",
+   "bpm": 117.8,
+   "count": 1.0,
+   "cents": -6,
+   "seconds": 148
+  },
+  {
+   "essay": "yngmym",
+   "part": "main",
+   "title": "You Never Give Me Your Money",
+   "track": "09 You Never Give Me Your Money",
+   "album": "Abbey Road",
+   "bpm": 90.6,
+   "count": 1.0,
+   "cents": 5,
+   "seconds": 243,
+   "charts": {
+    "13.1": 82.9,
+    "13.3": 86.8
+   }
+  },
+  {
+   "essay": "ys",
+   "part": "main",
+   "title": "Yellow Submarine",
+   "track": "06 Yellow Submarine",
+   "album": "Revolver",
+   "bpm": 110.8,
+   "count": 1.0,
+   "cents": -118,
+   "seconds": 159
+  },
+  {
+   "essay": "ywsm",
+   "part": "main",
+   "title": "You Won't See Me",
+   "track": "03 You Won't See Me",
+   "album": "Rubber Soul",
+   "bpm": 115.7,
+   "count": 1.0,
+   "cents": -4,
+   "seconds": 200
+  }
+ ]
+}

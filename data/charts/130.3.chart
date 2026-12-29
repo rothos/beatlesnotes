@@ -20,3 +20,5 @@ bass "Bass"       | A2 | -*0.5 D3*0.5 D#3*0.5 E3*2.5 |
 system Refrain to follow
 chords "Chords"   | A{I} | -{(V-of-IV)} |
 bass "Bass"       | A2 | A2 B2 Cn3 C#3 |
+
+differs he types D# as a chord. His essay makes it a bass note, as here. The bass A in the first bar of each version is added.

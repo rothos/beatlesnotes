@@ -9,30 +9,32 @@
 # section spells this lick "| F# - A - F# | A - F# - A | D", so it is written F#.
 #? Bar 3 of the fifth system: typed "F# A F", read as F# A F# per the essay; check the record.
 #? Phrases 2 and 3 start the bass on E (typed), not A as phrase 1 does; check it isn't a typo.
-#? Octaves (melody C#5, bass A2 and below) are a guess for register.
+# Octaves checked against the record: an octave lower than first transcribed.
 meter 3/4
 key A
 
 system
-voice "Melody"     | C#5 C#5 C#5 | C#5 B4 A4 | C#5 B4 A4 | C#5 B4 A4 |
+voice "Melody"     | C#4 C#4 C#4 | C#4 B3 A3 | C#4 B3 A3 | C#4 B3 A3 |
 bass "Bassline"    | A2 | G2 | F#2 | Fn2 |
 
 system
-voice "Melody"     | C#5 B4 A4 | C#5 - C#5 | E5 D5 C#5 | A4 |
+voice "Melody"     | C#4 B3 A3 | C#4 - C#4 | E4 D4 C#4 | A3 |
 bass "Bassline"    | E2 | G2 | F#2 | Fn2 C3 F2 |
 
 system
 voice "Melody"     | - |
-bass "Bassline"    | C3 D3 |
+bass "Bassline"    | C3*2 D3 |
 
 system
-voice "Melody"     | C#5 D5 E5 | C#5 B4 A4 | C#5 B4 A4 | C#5 B4 A4 |
+voice "Melody"     | C#4 D4 E4 | C#4 B3 A3 | C#4 B3 A3 | C#4 B3 A3 |
 bass "Bassline"    | E2 | G2 | F#2 | Fn2 |
 
 system
-voice "Melody"     | C#5 B4 A4 | E5 D5 C#5 | A4 | - |
+voice "Melody"     | C#4 B3 A3 | E4 D4 C#4 | A3 | - |
 bass "Bassline"    | E2 | G2 | F#2 A2 F#2 | A2 F#2 A2 |
 
 system
 voice "Melody"     | - | - |
 bass "Bassline"    | D3 D3 D3 | C3 C3 C3 |
+
+differs in the bass of the fifth line, bar 3, he types a plain F at the end. His essay spells it F#, as here.

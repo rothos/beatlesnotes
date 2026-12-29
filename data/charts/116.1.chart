@@ -1,27 +1,27 @@
 # Good Morning Good Morning, tune phrases spanning a fourth split into a third and a second
 # (figure 116.1)
 # Pollack's list of examples, one system per phrase, with the pitches he gives (no rhythm). Octaves chosen so each phrase spans the fourth he describes.
-#? Octaves are a guess from the record (E4 up to D5); example 2 (E G A E) in particular may sit an octave higher.
+# Octaves checked against the record: an octave lower than first transcribed.
 # lyrics as typed by Pollack are omitted here
 key A
 
 system
-voice   | A4 F#4 B4 |
+voice   | A3 F#3 B3 |
 
 system
-voice   | E4 G4 A4 E4 |
+voice   | E3 G3 A3 E3 |
 
 system
-voice   | G4 A4 F#4 A4 |
+voice   | G3 A3 F#3 A3 |
 
 system
-voice   | D5 C#5 A4 A4 |
+voice   | D4 C#4 A3 A3 |
 
 system
-voice   | A4 A4 F#4 B4 |
+voice   | A3 A3 F#3 B3 |
 
 system
-voice   | C#5 C#5 C#5 A4 D5 |
+voice   | C#4 C#4 C#4 A3 D4 |
 
 system
-voice   | A4 F#4 E4 |
+voice   | A3 F#3 E3 |

@@ -8,7 +8,7 @@
 # Added: the bass E in E-bars 1-2 and the A at the end are not typed; they are the chord roots
 # (Pollack says the outro's phrase has "the root note of each chord in the bassline").
 # Bass for the double plagal iterations is left to the chords.
-#? Bass octave of the scale (E3 down to A2) is chosen for range; check against the record.
+# Octaves checked against the record: an octave lower than first transcribed.
 key E
 
 system
@@ -16,4 +16,6 @@ chords              | [1] D A | E | [2] D A | E | [3] D A | E | [4] D A | E | [5
 
 system
 chords              | [1] E | [2] - | [3] - | [4] - | [5] - | [6] - | A{I} |
-bass "Bassline"     | E3 | - | E3 | D3 | C#3 | B2 | A2 |
+bass "Bassline"     | E2 | - | E2 | D2 | C#2 | B1 | A1 |
+
+differs the bass E in the first two E bars and the last A are added (chord roots).

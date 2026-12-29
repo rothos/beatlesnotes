@@ -4,13 +4,13 @@
 key E
 
 system "Listen ..."
-chords   | [m.1/3, 2x] E{I} g# g | f#{ii} B7{V} |
+chords   | [m.1/3, 2x] E{I}*2 g# g | f#{ii} B7{V} |
 
 system
-chords   | [m.5] E{I} g# g | f#{ii} F{flat-II} |
+chords   | [m.5] E{I}*2 g# g | f#{ii} F{flat-II} |
 
 system "Closer ..."
-chords   | [m.7/9, 2x] E{I} g# g | f#{ii} B7{V} |
+chords   | [m.7/9, 2x] E{I}*2 g# g | f#{ii} B7{V} |
 
 system
 chords   | [m.11] A{IV} | B{V} |

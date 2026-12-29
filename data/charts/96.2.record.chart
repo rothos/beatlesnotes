@@ -1,0 +1,12 @@
+# Here, There and Everywhere, verse, our reading of the record (compare 96.2.chart, Pollack's version).
+# Two beats to a chord. The climb G a b C was checked beat by beat in all four verses, with the bass on
+# each root. f#m7 is Gar's reading; Pollack hears it half-diminished, and the audio analysis couldn't settle it.
+key G
+
+system
+chords              | G{I} a{ii} | b{iii} C{IV} | G{I} a{ii} | b{iii} C{IV} |
+
+system
+chords              | f#7{e: ii} B7{V} | f#7{ii} B7{V} | e{e: i / G: vi} a{ii} | a7{ii} D7{V} |
+
+differs a and b minor on the way from G up to C in bars 1 to 4. The f# chord is a plain minor seventh, not half-diminished. Bar 8 has a7 and D7, not C and D.

@@ -12,9 +12,9 @@
 key E
 
 system
-voice "Paul"        E4 | [5] G4 F#4 | E4 E4 |
-voice "John"        A3 | A3 A3 | A3 A3 |
+voice "Paul"        E4 | [5] G4 F#4 | E4*3 E4 |
+voice "John"        A3 | A3 A3 | A3*3 A3 |
 
 system
-voice "Paul"        | [7] F#4 | - | E4 | - A4 G4 | E4 |
+voice "Paul"        | [7] F#4 | - | E4 | -*2 A4 G4 | E4 |
 voice "John"        | B3 B4*3 | - | C#5 | - | r |

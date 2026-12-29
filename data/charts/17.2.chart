@@ -11,3 +11,5 @@ bass "Bassline"     | D3 | C#3 | B2 | Bb2 | A2 | C#3 |
 system
 chords "Chords"     | D{I} | f#{iii} | b{vi} | g{iv} | D{I} | A{V} | D{I} | - |
 bass "Bassline"     | D3 | C#3 | B2 | Bb2 | A2 | C#3 | D3 | - |
+
+differs the bass D in the last bar is added.

@@ -4,7 +4,7 @@
 # and the "&" of 4, so the D and B chords arrive in the bass just before their downbeats.
 # Added: the bass B in the first bar of the middle phrase (he starts typing the bass in its second
 # bar, on the downbeat B). The "1" over the B chord's first bar is kept in the beat row.
-#? Bass octave (B2 up to D3) is a choice for range; check against the record.
+# Octaves checked against the record: an octave lower than first transcribed.
 key E
 
 system
@@ -13,7 +13,7 @@ chords                | E{I} | - | - | - |
 system
 words "Beats"         | r | 1 2 3*0.5 &*0.5 4*0.5 &*0.5 | r | 1 2 3*0.5 &*0.5 4*0.5 &*0.5 |
 chords                | B{V} | - | D{flat-VII} | - |
-bass "Bass"           | B2 | B2*2.5 C3*0.5 C#3*0.5 D3*0.5 | - | -*2.5 C#3*0.5 Cn3*0.5 B2*0.5 |
+bass "Bass"           | B1 | B1*2.5 C2*0.5 C#2*0.5 D2*0.5 | - | -*2.5 C#2*0.5 Cn2*0.5 B1*0.5 |
 
 system
 words "Beats"         | 1 | r |
@@ -22,3 +22,5 @@ bass "Bass"           | - | - |
 
 system
 chords                | E{I} C{flat-VI} | B{V} | E{I} C{flat-VI} | B{V} |
+
+differs the bass B in the first bar of the middle phrase is added.

@@ -3,18 +3,21 @@
 # phrase and the start of B. The A-flat and C bass notes in bars 6-7 are the chord roots, added;
 # the second half has chords only, as typed.
 #? Bars 6-8: bass roots added (A-flat, C); Paul's actual line there is not given.
+# Octaves checked against the record: an octave lower than first transcribed.
 key C
 
 system
 chords             | C{I} | - | a{vi} | - |
-bass "Bass"        | C3 | B2 | A2 | G2 |
+bass "Bass"        | C2 | B1 | A1 | G1 |
 
 system
 chords             | F{IV} | A-flat{flat-VI} | C{I} | - |
-bass "Bass"        | F2 | Ab2 | C3 | - |
+bass "Bass"        | F1 | Ab1 | C2 | - |
 
 system
 chords             | C{I} | - | a{vi} | - |
 
 system
 chords             | F{IV} | B-flat{flat-VII} | C{I} | - |
+
+differs the bass notes Ab and C in bars 6 and 7 are added (chord roots).

@@ -27,9 +27,11 @@ data/               WHAT — structured indexes (JSON)
   projects.json       twelve recording projects (Eerola)
   alphabet.json       alphabetical index with MacDonald numbers
   glossary.json       definitions written for this edition
-  tempo.json          record tempos from the Isophonics beat annotations (tools/import_tempo.py)
+  recordings.json     tempo, pitch and beat count of each record, measured from the audio (tools/audio/)
   beatlesdb.json      main writer, lead vocal, length, Billboard rank, Wikipedia link per song,
                       from the Beatles DB (tools/import_beatlesdb.py)
+  charts/*.chart      transcriptions of Pollack's charts; <figure>.record.chart holds our reading of the record where it
+                      differs, and the page then offers both ("Our reading" / "Pollack's")
 site/               HOW — presentation only
   site.toml           title, base URL
   templates/*.html    Jinja templates
@@ -37,6 +39,9 @@ site/               HOW — presentation only
   static/js/          site.js (settings, search, keys), charts.js (chart parser + synth),
                       essay.js, home.js, songs.js, lists.js
 build.py            content + data + site -> dist/
+tools/audio/        measures the records: analyse.py (beats, tuning), export_figures.js and align.py (charts
+                    against the record), make_recordings.py (-> data/recordings.json), stems.py and check_lines.py
+                    (tunes and bass lines against the separated voice and bass). Audio is never stored here.
 tools/import_mirror.py   one-time importer from the mirror (read-only source)
 ```
 
@@ -53,9 +58,9 @@ tools/import_mirror.py   one-time importer from the mirror (read-only source)
 
 ## Features
 
-- Full-text search over every note (`/` or ⌘K), with matches highlighted on the page you open.
-- Chord charts as bars, with Web Audio playback starting at the record's tempo (measured from the
-  Isophonics beat annotations for the 12 studio albums; 120 bpm elsewhere), a tempo slider, and the typed version a click away.
+- Full-text search over every note (`/` or ⌘K).
+- Chord charts as bars, with Web Audio playback starting at the record's tempo (measured
+  from the audio, passage by passage where the speed changes), a tempo slider, and the typed version a click away.
   Rows typed one above another (soprano, alto, bass line, melody over chords) are drawn as one system
   and play together: chords as chords, a bass line low, other lines as single notes.
 - A form strip for each song, linked to the section walkthrough.

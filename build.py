@@ -224,6 +224,10 @@ class Renderer:
             # a hand transcription of the chart, if there is one (data/charts/<figure>.chart)
             sc = ROOT / "data/charts" / f"{num}.chart"
             score = f'<pre class="chart-score" hidden>{html.escape(sc.read_text(encoding="utf-8"))}</pre>' if num and sc.exists() else ""
+            # and our own reading of the record, where it differs from Pollack's chart (data/charts/<figure>.record.chart)
+            rc = ROOT / "data/charts" / f"{num}.record.chart"
+            if num and rc.exists():
+                score += f'<pre class="chart-record" hidden>{html.escape(rc.read_text(encoding="utf-8"))}</pre>'
             return f'<figure class="chart"{idattr} data-fig="{html.escape(num)}"><pre class="chart-src">{body}</pre>{score}{cap}</figure>\n'
         return f'<pre class="plain">{body}</pre>\n'
 
@@ -318,10 +322,23 @@ def main():
     projects = load_json("projects.json")
     alphabet = load_json("alphabet.json")
     glossary = load_json("glossary.json") if (DATA / "glossary.json").exists() else []
-    tempo_data = load_json("tempo.json") if (DATA / "tempo.json").exists() else {"songs": []}
-    tempos = {t["key"]: t for t in tempo_data["songs"]}
+    # tempo, pitch and beat count of each record (tools/audio/), by note and part
+    recordings = {(r["essay"], r["part"]): r for r in load_json("recordings.json")["songs"]} if (DATA / "recordings.json").exists() else {}
 
-    def tempo_key(title):
+    def sounding_key(key, rec):
+        """Where the record sounds nearer another key than the one Pollack names, say which."""
+        if not key or not rec or abs(rec["cents"]) < 60:
+            return None
+        m = re.match(r"([A-Ga-g])(-flat|-sharp|#)?", key)
+        pc = {"c": 0, "d": 2, "e": 4, "f": 5, "g": 7, "a": 9, "b": 11}[m[1].lower()] + {"-flat": -1, "-sharp": 1, "#": 1}.get(m[2], 0)
+        semis = round(rec["cents"] / 100)
+        name = "C D-flat D E-flat E F F-sharp G A-flat A B-flat B".split()[(pc + semis) % 12]
+        name = name[0].lower() + name[1:] if m[1].islower() else name
+        off = rec["cents"] - 100 * semis
+        how = "exactly" if abs(off) < 5 else f"about {abs(off)} cents {'flat' if off < 0 else 'sharp'}"
+        return f"Sounds in {name}, not {m[0]} ({how})"
+
+    def title_key(title):
         t = title.lower().replace("&", "and")
         t = re.sub(r"\(.*?\)", "", t)
         return re.sub(r"[^a-z0-9]+", "", t)
@@ -348,11 +365,10 @@ def main():
                 part["key_info"] = parse_key(meta.get("key"))
                 part["meter_short"] = parse_meter(meta.get("meter"))
                 part["form_parts"] = parse_form(meta.get("form"))
-                t = tempos.get(tempo_key(part.get("title", ""))) if meta else None
-                if t:
-                    part["bpm"], part["bpb"] = t["bpm"], t["beats_per_bar"]
+                part["rec"] = recordings.get((fm["slug"].split(".")[0], part["id"])) if meta else None
+                part["sounds"] = sounding_key(meta.get("key"), part["rec"])
                 if meta and kind_dir == "essays":
-                    part["facts"] = facts.get(tempo_key(part.get("title", "")))
+                    part["facts"] = facts.get(title_key(part.get("title", "")))
             fm["written_date"], fm["revised_date"] = essay_dates(fm)
             essays[fm["slug"]] = fm
 
@@ -424,7 +440,7 @@ def main():
             meta = (part or {}).get("meta", {})
             al = alpha_by_link.get(tr["link"], {})
             pj = proj_by_link.get(tr["link"], {})
-            fx = facts.get(tempo_key(tr["title"])) or (part or {}).get("facts") or {}
+            fx = facts.get(title_key(tr["title"])) or (part or {}).get("facts") or {}
             song = {
                 "canon": key, "md": tr["md"], "title": tr["title"], "kind": tr["kind"], "note": tr.get("note"),
                 "href": tr["href"], "slug": e["slug"] if e else None,

@@ -4,7 +4,7 @@ key a
 
 system
 caption 2X
-chords   | a{i} G | F7{VI} G |
+chords   | a{i}*3 G | F7{VI}*3 G |
 
 system
 chords   | a{i} | g7{ii-of-VI} | C{V-of-VI} |

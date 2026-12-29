@@ -109,8 +109,6 @@
   // A normalised term as a regex source that matches either quote style; `html` when matching escaped text.
   const termPattern = (t, html) => [...t].map((c) => c === "'" ? "['‘’]"
     : c === '"' ? (html ? '(?:&quot;|["“”])' : '["“”]') : reEsc(html ? esc(c) : c)).join("");
-  PN.norm = norm;
-  PN.termPattern = termPattern;
 
   function search(raw) {
     const query = norm(raw.trim());
@@ -162,8 +160,7 @@
       const meta = [d.n ? "No. " + d.n.split(".")[0] : "", d.k].filter(Boolean).join(", ");
       const title = esc(d.t).replace(new RegExp("(" + r.terms.map((t) => termPattern(t, true)).join("|") + ")", "gi"), "<mark>$1</mark>");
       const sn = d.tl.includes(r.terms[0]) && r.terms.length === 1 ? "" : `<span class="r-s">${snippet(d, r.terms)}</span>`;
-      const q = encodeURIComponent(raw.trim());
-      return `<li><a href="${root}${d.u}?hl=${q}" id="sr-${i}"><span class="r-t">${title}</span><span class="r-m">${esc(meta)}</span>${sn}</a></li>`;
+      return `<li><a href="${root}${d.u}" id="sr-${i}"><span class="r-t">${title}</span><span class="r-m">${esc(meta)}</span>${sn}</a></li>`;
     }).join("");
   }
 

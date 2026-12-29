@@ -62,10 +62,18 @@ tune (use it where Pollack drew the tune as a graph, notes placed higher and low
 - `r` silence.
 - a word (in `words` rows).
 
-**Timing.** By default the events in a bar share it equally, and that is the rule to follow: do not
-read rhythm from where Pollack typed things across the bar, which is too loose to trust. Use `*n`
-(n beats) only where the rhythm is actually marked: holds (`C - - -`, `F E -`), a beat-count or
-accent row above the music, or the essay text saying so. `C5*2 Bb4 Ab4` in 4/4 is a half note then
+**Departures from Pollack.** `differs <text>` puts a line under the chart, "Differs from Pollack: ...". Use it
+whenever the chart changes a note, chord or numeral he typed, or adds one. Octaves, rhythm, held blanks and
+respelled chord names don't need it (the About page covers those).
+
+**Timing.** By default the events in a bar share it equally. Two things override that, with `*n`
+(n beats): a rhythm that is actually marked (holds like `C - - -`, a beat-count or accent row, the
+essay text saying so), and typed columns that clearly line up with the beat. In "|B A G#  |", eight
+columns to a 4/4 bar, the notes are on beats 1, 2 and 3; they are not a triplet. Three, five or six
+events in a bar should almost never be equal shares: look at the columns, and at the record if they are
+unclear. Keep equal shares where the columns are loose (long chord names push things along) or where a
+chart's comments say so. Michelle's intro (82.1) is in equal notes on purpose: leave it.
+`C5*2 Bb4 Ab4` in 4/4 is a half note then
 two quarters; events without `*n` share whatever is left equally. Events before the first `|` are a pickup, one beat each unless marked. Every row of a system
 must have the same number of bars; use `-` for a bar where a part holds, or `r` for one where it is
 silent. Line rows up by meaning, not by spacing.
@@ -87,7 +95,7 @@ Read the typed chart with the paragraphs before and after it: Pollack usually sa
 are ("the bassline", "parallel tenths", "the topline"). Keep everything he wrote that can be shown,
 and add only what the chart plainly implies (say so in a `#` comment when you add a note he didn't
 type). Choose octaves that make musical sense for the part: melodies usually C4-G5, bass lines
-E2-D3, inner voices between. Rhythm: equal shares unless marked (see Timing).
+E2-D3, inner voices between. Rhythm: equal shares unless marked or clear from the columns (see Timing).
 
 Spell chords so the reader understands them; if Pollack's wording isn't understood by the checker
 ("E added 6th"), use the nearest standard symbol (`E6`) and keep his wording in a comment. Charts

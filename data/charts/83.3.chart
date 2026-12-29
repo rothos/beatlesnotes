@@ -2,15 +2,15 @@
 # Fourteen bars: the first four twice, then four, then a two-bar phrase. Tune notes share each bar
 # equally. The G# typed at the start of the E bar in the second system is held through the next bar (added
 # "-"); no tune is typed for the last two bars.
-#? Register of the tune (E4-B4) is a guess.
+# Octaves checked against the record: an octave lower than first transcribed.
 key E
 
 system
-voice "Tune"     | [2X] B4 B4 B4 G#4 | A4 G#4 F#4 E4 | F#4 F#4 F#4 G#4 | A4 |
+voice "Tune"     | [2X] B3 B3 B3 G#3 | A3 G#3 F#3 E3 | F#3 F#3 F#3 G#3 | A3 |
 chords           | E{I} | - | a{iv} | - |
 
 system
-voice "Tune"     | A4 A4 A4 A4 | G#4 F#4 E4 F#4 | G#4 | - |
+voice "Tune"     | A3 A3 A3 A3 | G#3 F#3 E3 F#3 | G#3 | - |
 chords           | a{iv} | B{V} | E{I} | - |
 
 system

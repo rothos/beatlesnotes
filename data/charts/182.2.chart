@@ -4,6 +4,7 @@
 # Bass octaves: the line climbs A C D F G G#, into the a of the next bar.
 #? First half-measure: the bass is typed "G G#+"; the "+" is unexplained and left out.
 #? Second half-measure: "g g# a" sit in the chord row with "?" numerals; they may be meant as a rising bass (G G# A, like the first half-measure's) rather than minor chords.
+# Octaves checked against the record: an octave lower than first transcribed.
 meter 4/4
 key a
 
@@ -11,7 +12,7 @@ system
 chords   | a{a: i} | - | - | - | - | - |
 
 system
-bass "Bass"  | A2 C3 | D3 F3 | [** half measure] <2> G3 G#3 |
+bass "Bass"  | A1 C2 | D2 F2 | [** half measure] <2> G2 G#2 |
 chords       | a{i} C{III} | G{VII6/4} F{IV} | <2> r{?} E{V} |
 
 system

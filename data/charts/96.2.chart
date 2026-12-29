@@ -7,5 +7,5 @@ system
 chords              | G{I} | - C{IV} | G{I} | - C{IV / e: VI} |
 
 system
-chords              | f#{e: ii*} B{V} | f#{ii*} B{V} | e{e: i / G: vi} a{ii} | C{IV} D{V} |
+chords              | f#-half-dim7{e: ii*} B{V} | f#-half-dim7{ii*} B{V} | e{e: i / G: vi} a{ii} | C{IV} D{V} |
 caption * the f# chord is a "half-diminished" seventh: a diminished triad (F# A C) with a minor seventh (E)

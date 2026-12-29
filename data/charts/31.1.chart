@@ -12,3 +12,5 @@ words "Beats"    | r | r | r | 1 2 3 4 | 1 2 3~~~~~ 4 |
 # lyrics as typed by Pollack are omitted here; x marks each sung syllable
 words "Sung rhythm" | r | r | r | r*2 x*2 | -*2 x x |
 chords           | Emaj7{I} | A{IV} | Emaj7{I} | A{IV} | -*2 B{V}*2 |
+
+differs he types E7. His essay calls it a Major seventh, so it is E Major 7 here.

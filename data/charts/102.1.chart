@@ -2,7 +2,7 @@
 # A A B B C: the first system is played twice. In the B phrases the b-minor chord is held in the
 # upper voices over a chromatically descending bassline; the last bass note, G#, makes it a
 # half-diminished seventh on G# (vii half-dim of ii). The C phrase descends diatonically from C.
-#? Bass octave (B2 down to G2) chosen for range.
+# Bass octaves follow the record.
 key G
 
 system
@@ -11,8 +11,8 @@ chords             | G{I} | - | - | - |
 
 system
 chords "Harmony"   | b{iii} | - | b{iii} | - |
-bass "Bassline"    | B2 Bb2 | A2 G#2{vii half-dim of ii} | B2 Bb2 | A2 G#2{vii half-dim of ii} |
+bass "Bassline"    | B1 Bb1 | A1 G#1{vii half-dim of ii} | B1 Bb1 | A1 G#1{vii half-dim of ii} |
 
 system
 chords "Harmony"   | C{IV} | a{ii} D{V} | G{I} | - |
-bass "Bassline"    | C3 B2 | A2 D3 | G2 | - |
+bass "Bassline"    | C2 B1 | A1 D2 | G2 | - |

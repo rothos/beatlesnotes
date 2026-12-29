@@ -23,3 +23,5 @@ chords "Chords"   | E{V} | D{IV} |
 system
 chords "Chords"   | A{I} | -*0.5 D{IV}*1 E{V}*2.5 |
 bass "Bass"       | A2 | -*0.5 D3*0.5 D#3*0.5 E3*2.5 |
+
+differs he types D# as a chord. His essay makes it a bass note, as here. The B chord at the end of the third phrase and some of the bass are added.

@@ -24,3 +24,5 @@ system
 words "Count"  | 1 2 3 4 | 1 2 ..3 4*0.5 &*0.5 | 1 2 3 4 | 1 2 3 4 |
 words "Sung rhythm" | - | -*1 x x x*0.5 x*0.5 | - | - |
 chords         | F7{I} | - | - | - |
+
+differs the F7 chord is added, from his description of the harmony. He types only the rhythm.

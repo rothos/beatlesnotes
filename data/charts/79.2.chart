@@ -1,19 +1,18 @@
 # Nowhere Man, bridge (figure 79.2)
-# Tune and chords as typed; notes share their bars equally (the typed spacing is not trusted for
-# rhythm). The first two bars are played twice.
-#? Octaves are a guess: the tune is set to climb B3 to B4 in the first phrase and peak on E5 in
-#? the third, giving the arch Pollack describes; parts of it may lie an octave lower on the record.
+# Tune and chords as typed; the rhythm follows the typed columns, settled to the nearest half beat by the
+# voice on the record. The first two bars are played twice.
+# Octaves by ear, against the record.
 key E
 
 system
 caption 2X
-voice "Tune"      | B3 C#4 | E4 F#4 G#4 B4 |
+voice "Tune"      | B3*3 C#4 | E3*0.5 F#3*2 G#3*1 B3*0.5 |
 chords "Chords"   | g#{iii} | A{IV} |
 
 system
-voice "Tune"      | B4 B4 | E5 D#5 C#5 B4 |
+voice "Tune"      | B3*3.5 B3*0.5 | E4*1 D#4*0.5 C#4*0.5 B3*2 |
 chords "Chords"   | g#{iii} | A{IV} |
 
 system
-voice "Tune"      | C#5 B4 G#4 B4 | - |
+voice "Tune"      | C#4*0.5 B3*1 G#3*1 B3*1.5 | - |
 chords "Chords"   | - | B{V} |

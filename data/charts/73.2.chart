@@ -14,3 +14,5 @@ bass "Bassline"      | C3 B2 | Bb2 F2 | G2 | - |
 
 system
 chords "Chords"      | F{IV} | G{V} | C{I 6} -{5} | a{vi} |
+
+differs the bass G in bars 3 and 4 is added (chord root).

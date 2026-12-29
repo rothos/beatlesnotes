@@ -1,4 +1,4 @@
-/* Notes on … — essay pages: outline, read state, form strip, glossary terms, search highlights. */
+/* Notes on … — essay pages: outline, read state, form strip, glossary terms. */
 (function () {
   "use strict";
   const art = document.querySelector("article.essay");
@@ -171,28 +171,5 @@
     prose.addEventListener("click", (e) => { const t = e.target.closest(".gl-term"); if (t) { pop ? hide() : show(t); } });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") hide(); });
     window.addEventListener("scroll", () => { if (pop && Math.abs(window.scrollY - shownAt) > 60) hide(); }, { passive: true });
-  }
-
-  // ---------------------------------------------------------------- highlight search terms (?hl=…)
-  const hl = new URLSearchParams(location.search).get("hl");
-  if (hl && prose) {
-    const q = PN.norm(hl.trim());
-    const terms = (/^".*"$/.test(q) ? [q.slice(1, -1)] : q.split(/\s+/)).filter((t) => t.length > 1);
-    if (terms.length) {
-      const src = "(" + terms.map((t) => PN.termPattern(t, false)).join("|") + ")";
-      const re = new RegExp(src, "gi"), has = new RegExp(src, "i");  // `has` has no lastIndex to carry over
-      const walker = document.createTreeWalker(prose, NodeFilter.SHOW_TEXT);
-      const hits = [];
-      while (walker.nextNode()) if (has.test(walker.currentNode.nodeValue)) hits.push(walker.currentNode);
-      hits.forEach((n) => {
-        if (n.parentElement.closest("pre")) return;
-        const frag = document.createDocumentFragment();
-        n.nodeValue.split(re).forEach((part, i) => {
-          if (i % 2) { const m = document.createElement("mark"); m.textContent = part; frag.appendChild(m); }
-          else frag.appendChild(document.createTextNode(part));
-        });
-        n.replaceWith(frag);
-      });
-    }
   }
 })();

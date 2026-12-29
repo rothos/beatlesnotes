@@ -5,7 +5,7 @@
 # first system, where he types nothing in it.
 # Mm. 5-6, the "turn" around A: B A G# A in half notes, the A of m. 5 a passing note under the
 # sustained b chord, the G# putting the E chord in first inversion.
-#? Bass octave (B2 A2 G#2, D3 C#3) chosen for range; check against the record.
+# Octaves checked against the record: an octave lower than first transcribed.
 key A
 
 system
@@ -13,10 +13,10 @@ words "Rhythm"      | r | 1 2 3 4 |
 chords "Chords"     | A{I} | D{IV}*1 E{V}*3 |
 
 system
-bass "Bassline"     | r | r D3*2 C#3 |
+bass "Bassline"     | r | r D2*2 C#2 |
 words "Rhythm"      | r | 1 2 3 4 |
 chords "Chords"     | A{I} | G{flat-VII}*1 D{IV}*3 |
 
 system
-bass "Bassline"     | B2*2 A2*2 | G#2*2 A2*2 |
+bass "Bassline"     | B1*2 A1*2 | G#1*2 A1*2 |
 chords "Chords"     | b{vi} | E{V}*2 A{I}*2 |

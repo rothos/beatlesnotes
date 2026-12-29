@@ -24,3 +24,5 @@ system
 voice "Guitar"    | G4 | C4 A3 C4 | E4 D4*0.5 C4*0.5 A3 | - |
 voice "Vocal"     | E4 G4 E4 | C4 A3 C4 | E4 D4*0.5 C4*0.5 A3 | - |
 chords "Chords"   | C{III} | - | a{i} | - |
+
+differs he types “c” in the last line but numbers it III, so it is C Major here.

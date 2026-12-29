@@ -13,3 +13,5 @@ voice contour   | E4 E4 F#4 F#4 E4 E4 F#4 F#4 | D4 D4 E4 E4 D4 D4 E4 E4 |
 voice           | C#4*2 C#4*2 | B3 |
 voice           | A3*2 A3*2 | G3 |
 chords          | A | G |
+
+differs he types “F” in the upper line’s second notes. They are read as F# here. The chords are added from Figure 16.1.

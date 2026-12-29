@@ -7,7 +7,7 @@
 key F
 
 system
-chords  | B-flat{IV} C{V} | d{vi} e-dim7{vii} F{I} | B-flat{IV} C{V} | d{vi} e-dim7{vii} F{I} |
+chords  | B-flat{IV} C{V} | d{vi} e-dim7{vii} F{I}*2 | B-flat{IV} C{V} | d{vi} e-dim7{vii} F{I}*2 |
 
 system
 chords  | B-flat{IV} C{V} | d{vi} | g{ii} C{V} | D-flat{flat-VI} |
