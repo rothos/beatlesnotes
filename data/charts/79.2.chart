@@ -1,18 +1,20 @@
 # Nowhere Man, bridge (figure 79.2)
-# Tune and chords as typed; the rhythm follows the typed columns, settled to the nearest half beat by the
-# voice on the record. The first two bars are played twice.
+# Tune and chords as typed. The rhythm is timed from the isolated voice on the record, over all three bridges:
+# the band plays straight, but the voice falls in triplets in places (D# C# B in bar 4 is a triplet on beat 2).
+# Bar 5 is settled by ear between that and the typed columns: G# is its second, clearer attack, after the slide.
+# The first two bars are played twice.
 # Octaves by ear, against the record.
 key E
 
 system
 caption 2X
-voice "Tune"      | B3*3 C#4 | E3*0.5 F#3*2 G#3*1 B3*0.5 |
+voice "Tune"      | B3*8/3 C#4*4/3 | E3*2/3 F#3*4/3 G#3*2/3 B3*4/3 |
 chords "Chords"   | g#{iii} | A{IV} |
 
 system
-voice "Tune"      | B3*3.5 B3*0.5 | E4*1 D#4*0.5 C#4*0.5 B3*2 |
+voice "Tune"      | B3*3.5 B3*0.5 | E4*1 D#4*1/3 C#4*1/3 B3*7/3 |
 chords "Chords"   | g#{iii} | A{IV} |
 
 system
-voice "Tune"      | C#4*0.5 B3*1 G#3*1 B3*1.5 | - |
+voice "Tune"      | C#4*2/3 B3*1 G#3*2/3 B3*5/3 | - |
 chords "Chords"   | - | B{V} |
