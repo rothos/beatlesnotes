@@ -553,8 +553,8 @@
       else if (name === "r") Object.assign(b, { rest: true, text: "" });
       else if (role === "words") Object.assign(b, { text: name.replace(/_/g, " "), word: true });
       else if (role === "chords") {
-        const ch = parseChord(name, prev.chord);
-        if (ch) { Object.assign(b, { chord: ch, text: ch.text }); prev.chord = ch; } else Object.assign(b, { text: name, word: true });
+        const tied = name[0] === "~", ch = parseChord(tied ? name.slice(1) : name, prev.chord);
+        if (ch) { Object.assign(b, { chord: ch, text: ch.text, tied }); prev.chord = ch; } else Object.assign(b, { text: name, word: true });
       } else {
         const notes = name.split("+").map((n) => NOTE_RE.exec(n));
         if (notes.every(Boolean)) {
@@ -664,6 +664,20 @@
     return { notes, bass };
   }
 
+  // a chord marked "~" in its chart grows out of the one before (a suspension resolving)
+  // its voicing: shared notes stay where they are, and the others move to the nearest place from the notes they replace
+  function resolve(chord, prev) {
+    const pcs = chord.iv.map((i) => (chord.pc + i) % 12);
+    const gone = prev.notes.filter((m) => !pcs.includes(m % 12));
+    const notes = pcs.map((pc) => {
+      const same = prev.notes.find((m) => m % 12 === pc);
+      if (same !== undefined) return same;
+      const from = gone.length ? gone[0] : prev.notes[0];
+      return from + ((((pc - from) % 12) + 18) % 12) - 6;
+    });
+    return { notes: notes.sort((a, b) => a - b), bass: prev.bass };
+  }
+
   // Start notes at time t; they sustain until release() is called with the time the next event starts.
   // notes: [[midi, amplitude], ...]
   function strike(bus, oscs, t, notes, vel) {
@@ -768,11 +782,11 @@
       evs.forEach((e) => {
         const b = e.b;
         const ev = { beat: start + e.at, track: b.riff ? "r" : trackOf(sys, row), role: b.riff ? "voice" : row.role, register: b.riff ? 64 : row.register, from: b };
-        if (b.chord) Object.assign(ev, { kind: "chord", chord: b.chord, noBass: hasBass, soft: voices > 0 });
+        if (b.chord) Object.assign(ev, { kind: "chord", chord: b.chord, tied: b.tied, noBass: hasBass, soft: voices > 0 });
         else if (b.pitch !== undefined) Object.assign(ev, { kind: "note", pitch: b.pitch, midi: b.midi, midis: b.midis });
         else if (b.rest) ev.kind = "rest";
-        else if (row.role === "chords") Object.assign(ev, { kind: "hold", noBass: hasBass, soft: voices > 0 });
-        else return;  // a held note simply keeps sounding
+        else if (row.role === "chords" && e.at === 0) Object.assign(ev, { kind: "hold", noBass: hasBass, soft: voices > 0 });
+        else return;  // a held note, or a chord held within its bar, simply keeps sounding (one held over the bar line is struck again, softly)
         events.push(ev);
       });
     }
@@ -896,15 +910,16 @@
       if (ev.kind === "chord" || ev.kind === "hold") {
         const chord = ev.chord || tr.last;
         if (!chord) return null;
+        const tied = !!(ev.tied && tr.last && tr.voicing);
         if (ev.chord) {
-          tr.voicing = placed.get(ev.from) || voice(chord, tr.voicing && tr.voicing.notes);
+          tr.voicing = placed.get(ev.from) || (tied ? resolve(chord, tr.voicing) : voice(chord, tr.voicing && tr.voicing.notes));
           placed.set(ev.from, tr.voicing);
         }
         else tr.voicing = tr.voicing || voice(chord, null);
         const notes = tr.voicing.notes.map((m) => [m, 0.16]);
         if (!ev.noBass) notes.push([tr.voicing.bass, 0.26]);
         tr.last = chord;
-        return { notes, vel: (ev.chord ? (chord.implied ? 0.55 : 1) : 0.5) * (ev.soft ? 0.7 : 1) };
+        return { notes, tied, vel: (ev.chord ? (chord.implied ? 0.55 : 1) : 0.5) * (ev.soft ? 0.7 : 1) };
       }
       // the octave closest to the previous note of this line, leaning toward the line's register so
       // a run of fourths doesn't carry it off the keyboard
@@ -948,6 +963,12 @@
         if (ev.kind === "rest") { if (tr.sounding) release(tr.sounding, t); tr.sounding = null; continue; }
         const h = sound(ev, tr);
         if (!h) continue;
+        if (h.tied && tr.sounding) {   // the shared notes ring on; only the suspended one moves
+          const stays = tr.sounding.filter((v) => h.notes.some(([m]) => m === v.m));
+          release(tr.sounding.filter((v) => !stays.includes(v)), t);
+          tr.sounding = stays.concat(strike(bus, oscs, t, h.notes.filter(([m]) => !stays.some((v) => v.m === m)), h.vel * 0.7));
+          continue;
+        }
         if (tr.sounding) release(tr.sounding, t, h.notes);
         tr.sounding = strike(bus, oscs, t, h.notes, h.vel);
       }
@@ -997,8 +1018,11 @@
     const items = [...wrap.querySelectorAll(".bar-system.stacked")].map((box) => ({ box, n: box.style.getPropertyValue("--n"), parts: [] }));
     if (!items.length) return;
     const cellsOf = (row) => [...row.children].filter((c) => !c.classList.contains("row-label"));
+    // three or more voices with one note to a bar: the bars can close up, so the whole chart stays in view on a line or two
+    const sparse = [...wrap.querySelectorAll(".bar")].every((b) => b.querySelectorAll(".beat").length <= 1);
     const fit = () => {
       items.forEach((it) => {
+        it.box.classList.remove("tight");
         if (it.parts.length) {   // put the bars back in the whole system first
           const rows = [...it.box.children];
           it.parts.forEach((part) => [...part.children].forEach((r, ri) => cellsOf(r).forEach((c) => rows[ri].appendChild(c))));
@@ -1010,6 +1034,10 @@
         const avail = wrap.clientWidth;
         if (!avail || it.box.scrollWidth <= avail + 1) return;   // (not laid out yet: wait for a resize)
         const rows = [...it.box.children];
+        if (sparse && rows.length > 2) {
+          it.box.classList.add("tight");
+          if (it.box.scrollWidth <= avail + 1) return;
+        }
         const room = avail - parseFloat(getComputedStyle(it.box).paddingLeft || 0) - 4;
         const widths = cellsOf(rows[0]).map((c) => c.getBoundingClientRect().width);
         const pack = (max) => {   // whole bars into lines no wider than the room, at most max bars a line

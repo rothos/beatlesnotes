@@ -75,14 +75,16 @@
 <section class="charts-note">
   <h2>The chord charts play</h2>
   <p>Pollack’s ASCII chord charts are redrawn as bars of music. Press the play button beside any chart to hear the progression, with each bar lit up as it sounds. The original typewriter version is one click away.</p>
-  <figure class="chart demo" data-fig="5.2"><pre class="chart-src">      |e       |-       |
-   G:  vi
+  <figure class="chart demo" data-fig="121.1" data-bpm="{{ demo.bpm }}"><pre class="chart-src"> Topline: |D#      C#  F#  |B       A   D   |
+Bassline: |B       A       |G       F       |
+       A:  V-of-V
 
-      |A7      |-       |
-       V-of-V
+          |B             C |D               |
+          |E               |-               |
+           V7
 
-      |C       |-       |G       |-       |
-       IV                I</pre><figcaption>The intro to “She Loves You” (<a href="note-sly.html#fig-5-2">figure 5.2</a>)</figcaption></figure>
+          |D             B |C               |
+           IV7</pre><pre class="chart-score" hidden>{{ demo.score }}</pre><figcaption>The intro to “I Am The Walrus” (<a href="note-iatw.html#fig-121-1">figure 121.1</a>)</figcaption></figure>
 </section>
 {% endblock %}
 {% block scripts %}

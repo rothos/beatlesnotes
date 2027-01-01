@@ -593,7 +593,10 @@ def main():
         write(f"page-{fm['slug']}.html", "page.html", p=fm, title=fm["title"])
 
     by_canon_grid = [s for s in songs if s["canon"]]
-    write("index.html", "home.html", songs=by_canon_grid, releases=canon["releases"], series=series,
+    # the home page's example: the Walrus intro from where the top line comes in (its first system is the bare B chord)
+    head, _, *rest = re.split(r"^(system)\b", (DATA / "charts/121.1.chart").read_text(encoding="utf-8"), flags=re.M)
+    demo = {"score": head + "".join(rest[1:]), "bpm": recordings[("iatw", "main")]["bpm"]}
+    write("index.html", "home.html", demo=demo, songs=by_canon_grid, releases=canon["releases"], series=series,
           n_essays=sum(1 for e in essays.values() if e["folder"] == "essays"), title=None)
     write("songs.html", "songs.html", songs=songs, title="All songs")
     write("albums.html", "albums.html", canon=canon, title="Releases")

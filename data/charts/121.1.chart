@@ -4,6 +4,7 @@
 # The bass notes are the chords (B A G F E D on the record); the top line's D over E makes E7, and
 # its C over D makes D7. The D under the last system is implied by his IV7; he doesn't type it.
 # Octaves checked against the record: an octave lower than first transcribed.
+# The note leading up to the D (third system) is C#; Pollack types C.
 key A
 
 system
@@ -15,11 +16,11 @@ voice "Topline"     | D#4*2 C#4 F#4 | B3*2 A3 D4 |
 chords "Bassline"   | B{V-of-V}*2 A | G*2 F |
 
 system
-voice "Topline"     | B3*3.5 C4*0.5 | D4 |
+voice "Topline"     | B3*3.5 C#4*0.5 | D4 |
 chords "Bassline"   | E{V7} | - |
 
 system
 voice "Topline"     | D4*3.5 B3*0.5 | C4 |
 chords "Bassline"   | D{IV7} | - |
 
-differs the last D chord is implied by his IV7. He doesn’t type it.
+differs the top line has C#, not C, leading up to the D. The last D chord is implied by his IV7. He doesn’t type it.

@@ -6,7 +6,7 @@
 # Pollack types no bass for bars 5-8, so those systems have chords only.
 # The asterisks mark the bars whose harmony he calls "extremely chromatic" (bars 4 and 5); kept as
 # the annotation under b7 and g#.
-# Bars 7-8: the 4-3 suspension over F#, resolving on beat 3 of bar 8.
+# Bars 7-8: the 4-3 suspension over F#, resolving on beat 3 of bar 8: written out as F#sus4, then F#.
 #? "F#8": read as the F# jumping up an octave (F#2 to F#3) on beat 4 of bar 2; it may be meant as an octave down instead.
 key B
 
@@ -22,4 +22,4 @@ system m. 5
 chords "Chords"     | g#{* * * * * *} | G{flat-VI} |
 
 system m. 7
-chords "Chords"     | F#{V4} | -*2 -{3}*2 |
+chords "Chords"     | F#sus4{V4} | -*2 ~F#{3}*2 |

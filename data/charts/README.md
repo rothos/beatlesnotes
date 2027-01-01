@@ -58,8 +58,12 @@ tune (use it where Pollack drew the tune as a graph, notes placed higher and low
   `#`, `b`, `n` (natural, drawn ♮: use it where Pollack writes "-nat"), `##`, `bb`. `F#5`, `Bb3`, `Fn4`.
 - notes sounding together: join with `+`, e.g. `A3+A4`.
 - a chord symbol (in `chords` rows).
-- `-` holds what came before (a tied note, a held chord).
+- `-` holds what came before (a tied note, a held chord). It rings on, except that a chord held into a new bar is struck
+  again, softly.
 - `r` silence.
+- `~` before a chord symbol, for a suspension resolving (`F#sus4*2 ~F#*2`): the notes it shares with the chord before
+  ring on, and only the others move. Without it the whole chord is struck again, which is right in many charts, so use
+  it one chart at a time, by ear.
 - a word (in `words` rows).
 
 **Departures from Pollack.** `differs <text>` puts a line under the chart, "Differs from Pollack: ...". Use it
